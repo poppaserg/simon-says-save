@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T07:40:00-05:00",
+  "updated": "2026-11-30T07:50:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -27,24 +27,13 @@
       "desc": "Google's newest smart thermostat learns your schedule and adjusts the temperature on its own to save energy. Bright, sharp display, and a temperature sensor comes in the box so you can balance a second room. Control it from your phone."
     },
     {
-      "asin": "B08HRPDYTP",
-      "title": "Google Nest Thermostat, Snow",
-      "brand": "Google",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "31% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "An easy Wi Fi thermostat that works in most homes without a C wire. Set schedules from your phone, and Eco mode helps trim your heating and cooling bill. A great gift for new homeowners."
-    },
-    {
       "asin": "B08J4C8871",
       "title": "Amazon Smart Thermostat",
       "brand": "Amazon",
       "category": "Smart Home",
       "type": "deal",
       "offer": "29% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A budget friendly Wi Fi thermostat you control with Alexa or the Alexa app. It learns your routines and can switch itself to eco mode when you leave. ENERGY STAR certified."
     },
@@ -98,7 +87,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "24% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 7 day programmable touchscreen thermostat with geofencing, so it adjusts when you leave and come home. Alexa ready and ENERGY STAR certified. Needs a C wire."
@@ -109,21 +98,10 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "21% off",
+      "offer": "18% off",
       "note": "Price drop",
       "code": null,
       "desc": "The white version of Honeywell's slim Wi Fi thermostat. Works with conventional and heat pump systems, with app and voice control."
-    },
-    {
-      "asin": "B0G3YJ9XVH",
-      "title": "Google Nest Learning Thermostat, 4th Gen, Gold",
-      "brand": "Google",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "11% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "The gold finish of Google's newest learning thermostat. It learns your schedule, adjusts itself to save energy and includes a room temperature sensor."
     },
     {
       "asin": "B0B1X7G9J2",
@@ -154,7 +132,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "37% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Four mini smart plugs that turn lamps, Christmas lights and small appliances on and off from your phone or by voice. Set timers and see how much energy each device uses."
     },
@@ -165,7 +143,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "48% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A wire free outdoor camera with sharp 2K video, motion activated spotlights and a siren. Get alerts on your phone and talk to anyone in the yard."
     },
@@ -176,7 +154,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "56% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A low cost video doorbell with crisp 2K+ video and two way talk. Runs on batteries, so it installs in minutes with no wiring."
     },
@@ -199,7 +177,7 @@
       "category": "Clothing",
       "type": "deal",
       "offer": "50% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "High rise, roomy baggy jeans with a cinched back waist for a relaxed but flattering fit. On trend and easy to dress up or down."
     },
@@ -210,7 +188,7 @@
       "category": "Clothing",
       "type": "deal",
       "offer": "49% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Wide leg jeans with a built in shaping panel that smooths the tummy. Comfortable stretch denim that looks polished."
     },
@@ -221,7 +199,7 @@
       "category": "Clothing",
       "type": "deal",
       "offer": "55% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Real shearling lined suede slippers that are water resistant, so you can step outside to grab the mail. A cozy gift for anyone on your list."
     },
@@ -232,7 +210,7 @@
       "category": "Clothing",
       "type": "deal",
       "offer": "63% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Soft faux fur slippers with a memory foam footbed and non slip soles. An easy, low cost stocking stuffer."
     },
@@ -243,7 +221,7 @@
       "category": "Clothing",
       "type": "deal",
       "offer": "43% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A light, drapey cardigan with pockets that layers over anything. Great for chilly offices and holiday travel."
     },
@@ -276,7 +254,7 @@
       "category": "Clothing",
       "type": "deal",
       "offer": "21% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A soft button front cropped cardigan in over 30 colors. Easy to layer over a tee or dress."
     },
@@ -287,7 +265,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "57% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Stream in 4K with Dolby Vision on any TV with an HDMI port, with smarter AI powered search through Alexa. A great stocking stuffer for any TV in the house."
     },
@@ -308,8 +286,8 @@
       "brand": "BolaButty",
       "category": "Electronics",
       "type": "deal",
-      "offer": "37% off",
-      "note": "Cyber Monday deal",
+      "offer": "17% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A small, water resistant speaker with up to 24 hours of battery. An easy gift under $20."
     },
@@ -320,7 +298,7 @@
       "category": "Tools",
       "type": "deal",
       "offer": "37% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A rechargeable precision screwdriver with 50 magnetic bits for phones, laptops, toys and gadgets. A handy gift for anyone who fixes things."
     },
@@ -353,7 +331,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "40% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Make ice cream, gelato and sorbet at home with a built in compressor, so there is no bowl to pre freeze. A fun family gift."
     },
@@ -374,7 +352,7 @@
       "brand": "Crock-Pot",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "36% off",
       "note": "Price drop",
       "code": null,
       "desc": "A plug in lunch box that heats up leftovers at work or on the road. Leak resistant and easy to clean."
@@ -386,20 +364,9 @@
       "category": "Home",
       "type": "deal",
       "offer": "31% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Adds moisture to dry winter air with a 360 degree mist nozzle, a soft night light and an aromatherapy tray for essential oils."
-    },
-    {
-      "asin": "B0H83MXVY8",
-      "title": "Dreo Smart Air Purifier",
-      "brand": "Dreo",
-      "category": "Home",
-      "type": "deal",
-      "offer": "21% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A quiet smart air purifier that pulls dust, pet dander and smoke from the air. Control it from your phone."
     },
     {
       "asin": "B0CW87SGMM",
@@ -430,7 +397,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "63% off",
-      "note": "Price drop",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": true,
       "desc": "The classic ceramic flat iron that heats up fast to about 400 degrees. Straightens or curls, and makes a great gift at this price."
@@ -442,7 +409,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "53% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A luxury mascara with a curved silicone wand that lifts and separates lashes without clumps. A rare deep discount on Lancome."
     },
@@ -452,21 +419,10 @@
       "brand": "Laura Geller",
       "category": "Beauty",
       "type": "deal",
-      "offer": "50% off",
-      "note": "Cyber Monday deal",
+      "offer": "55% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A baked powder foundation that color corrects and gives a natural matte finish. A long time bestseller."
-    },
-    {
-      "asin": "B01N6IJ1CW",
-      "title": "Laura Geller Baked Balance n Glow Foundation",
-      "brand": "Laura Geller",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "39% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A light to medium coverage baked foundation made for mature skin, with a soft glowy finish."
     },
     {
       "asin": "B0GS8YKMN3",
@@ -475,7 +431,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "40% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A rechargeable at home skin care device that uses LED light and microcurrent modes. A viral gift for skincare fans."
     },
@@ -486,7 +442,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "30% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A bouncy jelly face cream with collagen and niacinamide for hydrated, glowy skin."
     },
@@ -497,7 +453,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "48% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "An oil free night moisturizer with hyaluronic acid, niacinamide and ceramides. Dermatologist favorite for all skin types."
     },
@@ -508,7 +464,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "30% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Six of Burt's Bees classics for lips, hands, feet and cuticles in a gift ready box. An easy stocking stuffer."
     },
@@ -519,7 +475,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "32% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Cooling gel eye patches that help with puffiness and tired looking eyes. A fun self care gift."
     },
@@ -530,7 +486,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "38% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A moisturizing tinted balm with buildable color in over 20 shades. A classic stocking stuffer."
     },
@@ -541,7 +497,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "30% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A weekly leave in treatment and mask that repairs damage, adds moisture and fights frizz."
     },
@@ -552,7 +508,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "26% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "The viral overnight hydrogel sheet masks that turn clear as your skin soaks them up. Wake up plump and dewy."
     },
@@ -563,7 +519,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "29% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Amazon's color e ink notebook and reader. Write notes, mark up PDFs and read comics in soft color, with weeks of battery."
     },
@@ -574,7 +530,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "29% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A big Kindle you can write on like paper. Great for notes, journaling and reading in one device."
     },
@@ -596,7 +552,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "33% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A 50 inch 4K QLED TV for bedrooms or dorms, with Roku streaming built in."
     },
@@ -607,7 +563,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "41% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A smart digital photo frame that shows family photos and works with Alexa. A great gift for grandparents."
     },
@@ -629,7 +585,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "33% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A classic looking pocket speaker with big sound, waterproof build and 32 plus hours of battery."
     },
@@ -640,7 +596,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "37% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "The redesigned Beats Pill with louder sound, water resistance and up to 24 hours of play."
     },
@@ -673,7 +629,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "43% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Amazon's long time best selling vacuum. Strong suction, and the canister lifts off to clean stairs and furniture."
     },
@@ -706,20 +662,9 @@
       "category": "Home",
       "type": "deal",
       "offer": "38% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A spot cleaner for spills on rugs, stairs, couches and car seats. Handy for pets and kids."
-    },
-    {
-      "asin": "B0BP8GCN87",
-      "title": "Bissell Revolution HydroSteam Pet Carpet Cleaner",
-      "brand": "Bissell",
-      "category": "Home",
-      "type": "deal",
-      "offer": "25% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A full size carpet cleaner with steam power for deep cleaning pet messes and high traffic areas."
     },
     {
       "asin": "B0HDVZK5KP",
@@ -728,7 +673,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "22% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Dyson's smartest hair dryer that lowers heat as it gets close to your scalp to protect your hair."
     },
@@ -739,7 +684,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "30% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A fast, quiet, Dyson style hair dryer at a fraction of the price."
     },
@@ -750,7 +695,7 @@
       "category": "Health",
       "type": "deal",
       "offer": "40% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A slim smart electric toothbrush that tracks your brushing in the app."
     },
@@ -761,7 +706,7 @@
       "category": "Health",
       "type": "deal",
       "offer": "42% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A strong, quiet massage gun for sore muscles after workouts or long days."
     },
@@ -783,7 +728,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "34% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Two countertop ovens in one, so you can cook a main and a side at the same time. Perfect for holidays."
     },
@@ -805,7 +750,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "40% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A smart rice and grain cooker with a built in scale that measures water for you."
     },
@@ -816,7 +761,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "47% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Nonstick and stainless skillets in one set for everyday cooking."
     },
@@ -849,7 +794,7 @@
       "category": "Tools",
       "type": "deal",
       "offer": "34% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Jump start a dead car battery without another car. Also charges phones."
     },
@@ -860,7 +805,7 @@
       "category": "Tools",
       "type": "deal",
       "offer": "24% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A cordless drill plus bits and accessories. A great first toolkit."
     },
@@ -882,7 +827,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "15% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A keyless touchscreen deadbolt you can lock and unlock from your phone."
     },
@@ -904,7 +849,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "51% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Bright motion lights plus a 2K camera and siren for the driveway or backyard. Half off."
     },
@@ -915,7 +860,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "58% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Open the garage with a code or your phone, and see who is there on video."
     },
@@ -937,7 +882,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "32% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A low cost indoor or outdoor camera with color night vision."
     },
@@ -948,31 +893,9 @@
       "category": "Kids",
       "type": "deal",
       "offer": "52% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A kid friendly Alexa clock and speaker for bedtime routines, alarms and music."
-    },
-    {
-      "asin": "B0CV21CH75",
-      "title": "LEGO Creator 3 in 1 T. rex",
-      "brand": "LEGO",
-      "category": "Kids",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "Build a T. rex, then rebuild it as a triceratops or pterodactyl. Three toys in one."
-    },
-    {
-      "asin": "B09Q9848S5",
-      "title": "LEGO Star Wars Mandalorian N-1 Starfighter",
-      "brand": "LEGO",
-      "category": "Kids",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "Build the Mandalorian's ship with Grogu. A great gift for young Star Wars fans."
     },
     {
       "asin": "B075KX9NS7",
@@ -992,7 +915,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "38% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Make your own squishy water pets. A fun craft kit."
     },
@@ -1003,7 +926,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "35% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A compact cutting machine for cards, labels, iron on and stickers, with starter supplies."
     },
@@ -1025,7 +948,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "34% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": true,
       "desc": "Amazon's best selling floating shelves. Three matte black wood shelves with hidden brackets that hold up to 22 lb each. Great for books, plants, candles and photos in any room."
@@ -1037,7 +960,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "36% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "The same popular BAYKA shelves in a warm rustic brown farmhouse finish. Easy install with a level included. Perfect over a TV, bed or toilet."
     },
@@ -1048,7 +971,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "15% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": true,
       "desc": "Eight walnut wood slat panels, each about 47 by 24 inches, covering roughly 62 square feet. They cut echo and give any room a warm, modern accent wall. Screws are included, or you can use adhesive."
@@ -1072,7 +995,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "40% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "A powerful 2 HP blender with a 64 oz container and laser cut steel blades. It handles smoothies, frozen fruit, nut butters and even hot soups. Comes with the tamper."
@@ -1084,7 +1007,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "64% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "Stream in 4K with HDR10+ on any TV with an HDMI port. Netflix, Prime Video, Disney+, YouTube and thousands more apps in one place, with Alexa voice search."
@@ -1096,7 +1019,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "61% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Sharp 2K video with up to 6x zoom, so you can see who's at the door from your phone. Talk to visitors live and get alerts when motion is detected. Runs on a rechargeable battery, no wiring needed."
     },
@@ -1118,7 +1041,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "45% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A compact pod coffee maker that brews 8, 10 or 12 oz cups in minutes. The Strong button makes a bolder cup, and the 42 oz reservoir brews about 4 cups before refilling."
     },
@@ -1129,7 +1052,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, selling fast",
       "code": null,
       "desc": "Ultralight on ear wireless headphones with rich Beats sound and personalized spatial audio. Plush cushions and an adjustable fit for all day comfort, with up to 50 hours of battery life."
     },
@@ -1140,7 +1063,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "35% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "At home whitening strips from the top dentist recommended brand. 22 treatments with a no slip grip that whiten teeth up to 19 levels while staying enamel safe."
     },
@@ -1151,7 +1074,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "39% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "An 11 inch kids tablet with a sharp 2.5K screen and 8 GB of RAM for ages 6 to 12. Includes a protective case, a year of ad free Kids+ content and easy parental controls."
     },
@@ -1195,7 +1118,7 @@
       "category": "Baby",
       "type": "deal",
       "offer": "20% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A pressure mounted baby and pet gate that fits openings from 29 to 40 inches. It closes by itself, has a dual lock, installs with no tools and has a low threshold for strollers."
     },
@@ -1206,7 +1129,7 @@
       "category": "Baby",
       "type": "deal",
       "offer": "20% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A travel set for feeding on the go: a cooler that keeps breast milk cold for over 24 hours plus a fast, gentle bottle warmer. Small enough to fit in a diaper bag."
     },
@@ -1217,7 +1140,7 @@
       "category": "Tools",
       "type": "deal",
       "offer": "27% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A rechargeable electric air duster that spins up to 110,000 RPM with 3 speeds. It replaces canned air for keyboards, PCs, cars and more, and comes with 4 nozzles."
     },
@@ -1249,7 +1172,7 @@
       "brand": "Sony",
       "category": "Electronics",
       "type": "deal",
-      "offer": "24% off",
+      "offer": "26% off",
       "note": "Cyber Monday deal",
       "code": null,
       "desc": "Sony's newest flagship noise cancelling headphones, with a faster processor and 12 microphones for even quieter listening. Tuned with mastering engineers and built for clear calls."
@@ -1273,7 +1196,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "39% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": true,
       "desc": "A 55 inch 4K smart TV with HDR10+, Wi Fi 6 and a fast quad core processor. Fire TV and an Alexa voice remote are built in, so all your streaming apps are ready to go."
@@ -1285,7 +1208,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "30% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "A mesh Wi Fi system that blankets up to 6,000 square feet with fast, steady coverage. Supports internet plans up to 2.5 Gbps, so the whole family can stream and game without dead spots."
@@ -1297,22 +1220,10 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "30% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "The sturdy metal KitchenAid tilt head mixer in a smaller 4.5 quart size, with 10 speeds. Mixes up to 8 dozen cookies in one batch, and the steel bowl is dishwasher safe."
-    },
-    {
-      "asin": "B0FQFB8FMG",
-      "title": "Apple AirPods Pro 3",
-      "brand": "Apple",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, selling fast",
-      "code": null,
-      "pick": false,
-      "desc": "Apple's newest earbuds with up to 2x more noise cancelling than AirPods Pro 2, richer sound, built in heart rate tracking for workouts and Live Translation with iPhone."
     },
     {
       "asin": "B0GJTFXNRX",
@@ -1369,7 +1280,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "40% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "The classic Christmas tree scent of pine balsam and cedarwood in a large jar candle. Burns for up to 150 hours and makes an easy hostess gift."
@@ -1392,7 +1303,7 @@
       "brand": "LEGO",
       "category": "Christmas",
       "type": "deal",
-      "offer": "21% off",
+      "offer": "30% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -1404,8 +1315,8 @@
       "brand": "National Tree Company",
       "category": "Christmas",
       "type": "deal",
-      "offer": "71% off",
-      "note": "Cyber Monday deal",
+      "offer": "43% off",
+      "note": "Price drop",
       "code": null,
       "pick": true,
       "desc": "A tall, slim 7.5 foot artificial fir with a 30 inch base, perfect for smaller rooms and corners. Hinged branches drop into place for quick setup, and the needles are fire resistant."
@@ -1417,7 +1328,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "65% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "A full, lifelike 9 foot artificial fir with a wide 66 inch base for big rooms and high ceilings. Unlit so you can use your own lights, with hinged branches for easy setup."
@@ -1453,7 +1364,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "50% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "A long 100 foot string with 300 LEDs and 8 light modes, from steady glow to twinkle. Safe low voltage, water resistant and connects up to 4 strings."
@@ -1513,7 +1424,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "27% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "pick": false,
       "desc": "Six large cable knit stockings in cozy holiday patterns like snowflakes, reindeer and snowmen. Thick, stretchy yarn holds plenty of stocking stuffers for the whole family."
@@ -1524,8 +1435,8 @@
       "brand": "DG Direct",
       "category": "Christmas",
       "type": "deal",
-      "offer": "45% off",
-      "note": "Cyber Monday deal",
+      "offer": "30% off",
+      "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "A glittery silver star topper that fits most trees and projects moving snowflakes across the room. Plugs in with a long cord."
@@ -1626,7 +1537,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "27% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "JBL's big portable speaker with deep bass, a waterproof build and long playtime. A strong pick for tailgates, camping and outdoor gatherings."
     },
@@ -1637,7 +1548,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Noise cancelling earbuds from Anker with LDAC hi res audio and real time translation for over 100 languages. Handy for travelers and language learners."
     },
@@ -1648,7 +1559,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "49% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Affordable noise cancelling earbuds with a clever charging case that doubles as a phone stand. Transparency mode lets you hear what is around you."
     },
@@ -1681,7 +1592,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "39% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Budget friendly over ear headphones with hybrid active noise cancelling and a battery that lasts for days. A good first pair of noise cancelling headphones."
     },
@@ -1692,7 +1603,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "34% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A rugged, waterproof Bose speaker that floats and handles drops. Clear sound and a strap for hanging it on a bag or hook."
     },
@@ -1703,7 +1614,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "35% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A big 80 watt outdoor speaker with punchy bass, about 24 hours of playtime and a USB port that charges your phone. Built for the backyard and the beach."
     },
@@ -1746,7 +1657,7 @@
       "brand": "Garmin",
       "category": "Electronics",
       "type": "deal",
-      "offer": "44% off",
+      "offer": "43% off",
       "note": "Price drop",
       "code": null,
       "desc": "A health and fitness GPS watch with a colorful AMOLED display, sleep coaching and Body Battery energy tracking. Battery lasts up to about 11 days."
@@ -1758,7 +1669,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "36% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A large screen Android tablet for streaming, notes and schoolwork, with S Pen support. A strong value for students and families."
     },
@@ -1769,7 +1680,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "33% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "An everyday family tablet with fast charging, long battery life and expandable storage. Good for browsing, video calls and streaming."
     },
@@ -1791,7 +1702,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "38% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A lightweight wireless gaming headset with RGB lighting and a detachable mic. Very comfortable for long play sessions."
     },
@@ -1802,7 +1713,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "27% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A wireless multiplatform gaming headset for PS5 and PC with long battery life and a flip to mute mic."
     },
@@ -1812,8 +1723,8 @@
       "brand": "Samsung",
       "category": "Electronics",
       "type": "deal",
-      "offer": "39% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "42% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A 34 inch ultrawide WQHD monitor with HDR10 and a 100Hz refresh rate. Great for working with many windows open or for immersive games."
     },
@@ -1824,7 +1735,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "43% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A robot vacuum and roller mop with strong suction for pet hair and a station that empties the bin and washes the mop. Very hands free cleaning."
     },
@@ -1835,7 +1746,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "38% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A powerful robot vacuum and mop with fine filtration that is certified asthma and allergy friendly. A good fit for homes with kids or pets."
     },
@@ -1868,7 +1779,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "47% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Volume limited wired headphones for kids with a mic for online school and a share port so two kids can listen together."
     },
@@ -1879,7 +1790,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "43% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Wireless kids headphones with fun LED lights, volume limits and a very long battery that lasts for weeks of use. Great for road trips and flights."
     },
@@ -1890,7 +1801,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "24% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A large room air purifier with a pre filter, true HEPA filter and carbon layer that trap dust, pet dander and odors. Rated for rooms up to about 1,000 square feet."
     },
@@ -1901,7 +1812,7 @@
       "category": "Baby",
       "type": "deal",
       "offer": "32% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A video baby monitor with a 6 inch screen that works right out of the box with no WiFi, app or account, so there is nothing to hack. Long battery life and long range for moving around the house."
     },
@@ -1912,7 +1823,7 @@
       "category": "Baby",
       "type": "deal",
       "offer": "23% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A cordless travel bottle warmer that heats water or milk to body temperature in minutes. The wide opening makes it easy to clean and it is dishwasher safe."
     },
@@ -1923,7 +1834,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "32% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A beginner friendly folding drone with an adjustable 1080P camera and two batteries for longer flying time. A fun gift for older kids and first time pilots."
     },
@@ -1934,7 +1845,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "36% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A borosilicate glass kettle with a tea infuser and precise temperature control for green, black or herbal tea. It also works as a regular hot water kettle."
     },
@@ -1945,7 +1856,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "25% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A rechargeable sonic toothbrush with 5 modes, 3 intensity levels and up to about 60 days per charge. USB C charging makes it easy to travel with."
     },
@@ -1956,7 +1867,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "26% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A 500 watt food chopper with two 8 cup bowls, one glass and one stainless, so you can keep meat and veggies separate. Two speeds for chopping, mincing and pureeing."
     },
@@ -1967,7 +1878,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "34% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A powerful 1875 watt ionic dryer that cuts drying time and tames frizz. The diffuser makes it a favorite for curly and wavy hair."
     },
@@ -1989,7 +1900,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "52% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A soft faux fur heated throw with a fleece back and safety certification. Cozy for movie nights and an easy holiday gift."
     },
@@ -2000,7 +1911,7 @@
       "category": "Health",
       "type": "deal",
       "offer": "37% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A small, light massage gun with a heated metal head and 6 speeds. It fits in a gym bag and is easy to hold with one hand."
     },
@@ -2011,7 +1922,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "43% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A magnetic power bank that snaps onto MagSafe iPhones and charges wirelessly at up to 15 watts, with a USB C port for a second device. A handy stocking stuffer."
     },
@@ -2021,8 +1932,8 @@
       "brand": "KopBeau",
       "category": "Home",
       "type": "deal",
-      "offer": "41% off",
-      "note": "Cyber Monday deal",
+      "offer": "13% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A 1500 watt ceramic space heater with an adjustable thermostat and high, low and fan modes. Warms a bedroom or office quickly."
     },
@@ -2044,7 +1955,7 @@
       "category": "Tools",
       "type": "deal",
       "offer": "37% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A portable air pump with a built in battery that also runs from your car outlet. Set the pressure and it stops on its own. Good to keep in the trunk."
     },
@@ -2055,7 +1966,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "33% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A slim toaster with a touch screen for picking bread type and shade, plus four extra wide slots for bagels and thick bread."
     },
@@ -2077,7 +1988,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "47% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A high carbon steel knife set with chef, bread and santoku knives on a magnetic block. A great gift for someone who loves to cook."
     },
@@ -2088,7 +1999,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "27% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "An all in one turntable with built in speakers and a fully automatic tonearm, so it is easy for beginners. Plug it in and start playing vinyl."
     },
@@ -2099,7 +2010,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "28% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A kid sized pottery wheel kit with air dry clay, tools and paints for ages 6 and up. A creative screen free gift."
     },
@@ -2110,7 +2021,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "31% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A dimmable lamp that melts your jar candle from the top so you get the scent without a flame. A built in timer turns it off for you."
     },
@@ -2121,7 +2032,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "21% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Nine little kits of soft air dry clay with hats, noses and eyes to build your own snowmen. An easy stocking stuffer and a fun holiday craft for kids."
     },
@@ -2143,7 +2054,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "51% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A weather ready outdoor camera with wide angle 2K video so you can see more of your yard or driveway. Get alerts and talk through it from your phone."
     },
@@ -2154,7 +2065,7 @@
       "category": "Tools",
       "type": "deal",
       "offer": "35% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A portable jump starter for 12V cars and trucks with a built in flashlight and USB charging for phones. A smart thing to keep in the trunk this winter."
     },
@@ -2165,7 +2076,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "33% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A compact label maker with a built in keyboard that also prints from your phone over Bluetooth. Great for organizing pantries, school supplies and storage bins."
     },
@@ -2176,7 +2087,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "20% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A pocket size thermal label maker that prints from a phone app with no ink needed. Handy for labeling kids school items and home storage."
     },
@@ -2187,7 +2098,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "46% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A rechargeable sonic toothbrush with several cleaning modes and 8 brush heads, so one box can cover a whole family for a while."
     },
@@ -2209,7 +2120,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "22% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A very thin 5000mAh power bank that slips into a pocket or wallet sized spot in your bag. Good for topping up a phone on the go."
     },
@@ -2220,7 +2131,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "29% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A magnetic power bank that charges newer iPhones wirelessly at up to 25 watts and can fast charge other devices over USB C."
     },
@@ -2230,8 +2141,8 @@
       "brand": "Vamvo",
       "category": "Electronics",
       "type": "deal",
-      "offer": "22% off",
-      "note": "Cyber Monday deal",
+      "offer": "31% off",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A home projector with WiFi, Bluetooth and auto keystone so the picture squares itself up. Fun for backyard movie nights and kids sleepovers."
     },
@@ -2242,7 +2153,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "21% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "An ergonomic desk chair with lumbar support and armrests that flip up so it tucks under a desk. Good for home offices and homework spaces."
     },
