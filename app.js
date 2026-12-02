@@ -13,6 +13,8 @@
   grid.innerHTML = '<div class="skel"></div>'.repeat(6);
 
   const link = asin => `https://www.amazon.com/dp/${asin}?tag=${TAG}&linkCode=ll1`;
+  // A deal with an "ends" time drops off the site automatically once that time passes.
+  const live = d => !d.ends || new Date(d.ends) > Date.now();
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const pct = d => { const m = String(d.offer||'').match(/(\d+)\s*%/); return m ? +m[1] : 0; };
   const media = d => d.image ? `<div class="art photo"><img src="${esc(d.image)}" alt="" loading="lazy" width="400" height="400"></div>` : window.CAT_ART(d.category, d.title);
@@ -78,6 +80,7 @@
     if (d.type==='best') flags.push(`<li>${ICON.check}Popular on Amazon</li>`);
     if (d.code) flags.push(`<li>${ICON.bolt}Extra savings with code</li>`);
     const code = d.code ? `<div class="codebox"><code>${esc(d.code)}</code><button type="button" class="btn small" data-copy="${esc(d.code)}" aria-label="Copy code ${esc(d.code)}">Copy</button></div>` : '';
+    const ends = d.code && d.ends ? `<p class="asof">Enter the code at checkout. Code ends ${esc(new Date(d.ends).toLocaleDateString('en-US',{month:'short',day:'numeric'}))} and can stop early.</p>` : '';
     const on = saved.has(d.asin);
     const fav = `<button type="button" class="fav" data-fav="${esc(d.asin)}" aria-pressed="${on}" aria-label="${on?'Remove from saved':'Save for later'}: ${esc(d.title)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>`;
     const meta = [d.brand, d.category].filter(Boolean).join(' · ');
@@ -93,6 +96,7 @@
              : d.note ? `<p class="meta" title="${esc(d.note)}">${esc(d.note)}</p>` : ''}
         ${d.desc ? `<p class="desc">${esc(d.desc)}</p><button type="button" class="more" data-more>Details</button>` : ''}
         ${code}
+        ${ends}
         <div class="actions"><a class="btn primary" href="${link(d.asin)}" target="_blank" rel="noopener noreferrer sponsored">Get deal</a><button type="button" class="btn ghost share" data-share="${esc(d.asin)}" aria-label="Share: ${esc(d.title)}">${SHARE}Share</button></div>
       </div>
     </article>`;
@@ -103,8 +107,9 @@
     // Match every word, ignoring plurals (thermostats -> thermostat) and extra punctuation.
     const stem = w => w.replace(/[^a-z0-9$%]/g,'').replace(/(ies)$/,'y').replace(/(es|s)$/,'');
     const words = q.replace(/wi[\s-]?fi/g,'wifi').split(/\s+/).map(stem).filter(Boolean);
-    const hay = d => `${d.asin.toLowerCase()} ${d.title} ${d.brand} ${d.category} ${d.desc||''} ${d.note||''}`.toLowerCase().replace(/wi[\s-]?fi/g,'wifi').replace(/[^a-z0-9$% ]/g,' ');
+    const hay = d => `${d.asin.toLowerCase()} ${d.title} ${d.brand} ${d.category} ${d.desc||''} ${d.note||''} ${d.code||''}`.toLowerCase().replace(/wi[\s-]?fi/g,'wifi').replace(/[^a-z0-9$% ]/g,' ');
     let list = state.deals.filter(d =>
+      live(d) &&
       (state.type==='all' || (state.type==='saved' ? saved.has(d.asin) : state.type==='code' ? !!d.code : d.type===state.type && !d.code)) &&
       (state.cat==='All' || d.category===state.cat) &&
       (!words.length || (h => words.every(w => h.includes(w)))(hay(d))));
@@ -167,18 +172,22 @@
   tick(); setInterval(tick, 30000);
 
   const v = '?v=' + Date.now();
+  const opt = f => fetch(f + v).then(r=>r.ok ? r.json() : {deals:[]}).catch(()=>({deals:[]}));
   Promise.all([
     fetch('./deals.json' + v).then(r=>r.json()),
-    fetch('./deals-bf.json' + v).then(r=>r.ok ? r.json() : {deals:[]}).catch(()=>({deals:[]}))
-  ]).then(([data, bf]) => {
-    // Newest Black Friday batch goes first; it also replaces any older entry with the same ASIN.
-    const fresh = (bf.deals || []).map(d=>({...d, _asof: bf.updated})), ids = new Set(fresh.map(d=>d.asin));
-    state.deals = [...fresh, ...(data.deals || []).filter(d=>!ids.has(d.asin)).map(d=>({...d, _asof: data.updated}))];
-    state.updated = bf.updated || data.updated;
+    opt('./deals-bf.json'),
+    opt('./deals-codes.json')
+  ]).then(([data, bf, cd]) => {
+    // Promo codes come first, then the newest Black Friday batch, then the base list.
+    // The first entry for an ASIN wins, and anything past its "ends" time is left out.
+    const stamp = (src) => (src.deals || []).map(d=>({...d, _asof: src.updated}));
+    const seen = new Set();
+    state.deals = [...stamp(cd), ...stamp(bf), ...stamp(data)].filter(d => live(d) && !seen.has(d.asin) && seen.add(d.asin));
+    state.updated = [cd.updated, bf.updated, data.updated].filter(Boolean).sort((a,b)=>new Date(b)-new Date(a))[0];
     // A shared link (?d=ASIN) opens straight to that deal.
     const shared = new URLSearchParams(location.search).get('d');
     if (shared && /^[A-Z0-9]{10}$/i.test(shared) && state.deals.some(d=>d.asin===shared)) { state.q = shared; $('q').value = shared; setTimeout(()=>go('filters'), 300); }
-    const dt = new Date(bf.updated || data.updated);
+    const dt = new Date(state.updated);
     $('updated').textContent = 'Updated ' + dt.toLocaleDateString('en-US',{month:'short',day:'numeric'}) + ', ' + dt.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
     countUp($('count'), state.deals.length);
     const nCodes = state.deals.filter(d=>d.code).length;
