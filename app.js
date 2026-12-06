@@ -165,7 +165,7 @@
   function countUp(el, n){ let i=0; const step=()=>{ i=Math.min(n,i+Math.max(1,Math.ceil(n/20))); el.textContent=i; if(i<n) requestAnimationFrame(step); }; n?step():el.textContent='0'; }
   function tick(){
     const ms = SALE_END - Date.now(), el = $('countdown');
-    if (ms <= 0){ el.textContent = 'Ended'; return; }
+    if (ms <= 0){ const c = el.closest('.lb-cd'); if (c) c.style.display = 'none'; const t = document.querySelector('.lb-title'); if (t) t.textContent = 'Holiday Deals Are Live'; return; }
     const d = Math.floor(ms/864e5), h = Math.floor(ms%864e5/36e5), m = Math.floor(ms%36e5/6e4);
     el.textContent = d ? `${d}d ${h}h` : `${h}h ${m}m`;
   }
