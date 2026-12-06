@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:50:00-05:00",
+  "updated": "2026-12-06T07:45:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -8,7 +8,7 @@
       "brand": "Astercook",
       "category": "Kitchen",
       "type": "code",
-      "offer": "43% off",
+      "offer": "40% off",
       "note": "Enter the code at checkout. Codes can expire or sell out fast.",
       "code": "GZ0D6RTB",
       "pick": true,
@@ -20,33 +20,11 @@
       "brand": "Google",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "21% off",
+      "offer": "11% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
       "desc": "Google's newest smart thermostat learns your schedule and adjusts the temperature on its own to save energy. Bright, sharp display, and a temperature sensor comes in the box so you can balance a second room. Control it from your phone."
-    },
-    {
-      "asin": "B08J4C8871",
-      "title": "Amazon Smart Thermostat",
-      "brand": "Amazon",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "29% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A budget friendly Wi Fi thermostat you control with Alexa or the Alexa app. It learns your routines and can switch itself to eco mode when you leave. ENERGY STAR certified."
-    },
-    {
-      "asin": "B0DT9MC2Z9",
-      "title": "ecobee Smart Thermostat Essential",
-      "brand": "ecobee",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "21% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A simple ecobee Wi Fi thermostat that works with Alexa, Google Assistant and Siri. Set schedules and adjust the heat from anywhere, and it is ENERGY STAR certified to help save energy."
     },
     {
       "asin": "B0DSGCDMPT",
@@ -54,32 +32,10 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "27% off",
+      "offer": "24% off",
       "note": "Price drop",
       "code": null,
       "desc": "A slim Wi Fi thermostat from Honeywell with an easy app and voice control through Alexa or Google. Build heating and cooling schedules in a few taps and check the temperature from anywhere."
-    },
-    {
-      "asin": "B09XXS48P8",
-      "title": "ecobee Smart Thermostat Premium",
-      "brand": "ecobee",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "19% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "ecobee's top thermostat with Alexa and Siri built in, an included SmartSensor for room by room comfort and an air quality monitor. Works with Alexa, Google Home and Apple Home."
-    },
-    {
-      "asin": "B09XXTQPXC",
-      "title": "ecobee Smart Thermostat Enhanced",
-      "brand": "ecobee",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "18% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A mid range ecobee Wi Fi thermostat with a clean touchscreen, smart scheduling and support for add on room sensors. Works with Alexa, Google and Siri."
     },
     {
       "asin": "B09X69FSMB",
@@ -98,65 +54,10 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "18% off",
+      "offer": "26% off",
       "note": "Price drop",
       "code": null,
       "desc": "The white version of Honeywell's slim Wi Fi thermostat. Works with conventional and heat pump systems, with app and voice control."
-    },
-    {
-      "asin": "B0B1X7G9J2",
-      "title": "ecobee Comfort and Security Bundle with Smart Thermostat Premium",
-      "brand": "ecobee",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "23% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "ecobee's top thermostat plus a SmartSensor, so you can balance hot and cold rooms and get alerts when doors open. A full upgrade in one box."
-    },
-    {
-      "asin": "B0CLM8YCQ5",
-      "title": "ecobee Total Security and Savings Bundle",
-      "brand": "ecobee",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "23% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "The Smart Thermostat Premium bundled with ecobee sensors and security add ons for comfort, energy savings and home monitoring together."
-    },
-    {
-      "asin": "B0B14C719T",
-      "title": "Kasa Smart Plug Mini, 4 Pack",
-      "brand": "Kasa",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "37% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Four mini smart plugs that turn lamps, Christmas lights and small appliances on and off from your phone or by voice. Set timers and see how much energy each device uses."
-    },
-    {
-      "asin": "B0FWDWTNB9",
-      "title": "Ring Spotlight Cam 2K, Battery",
-      "brand": "Ring",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "48% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A wire free outdoor camera with sharp 2K video, motion activated spotlights and a siren. Get alerts on your phone and talk to anyone in the yard."
-    },
-    {
-      "asin": "B0G625WMBN",
-      "title": "Blink Battery Doorbell 2K+",
-      "brand": "Blink",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "56% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A low cost video doorbell with crisp 2K+ video and two way talk. Runs on batteries, so it installs in minutes with no wiring."
     },
     {
       "asin": "B0018OFKDY",
@@ -164,7 +65,7 @@
       "brand": "Levi's",
       "category": "Clothing",
       "type": "deal",
-      "offer": "53% off",
+      "offer": "33% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -176,8 +77,8 @@
       "brand": "Levi's",
       "category": "Clothing",
       "type": "deal",
-      "offer": "50% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "29% off",
+      "note": "Price drop",
       "code": null,
       "desc": "High rise, roomy baggy jeans with a cinched back waist for a relaxed but flattering fit. On trend and easy to dress up or down."
     },
@@ -187,8 +88,8 @@
       "brand": "Levi's",
       "category": "Clothing",
       "type": "deal",
-      "offer": "49% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "40% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Wide leg jeans with a built in shaping panel that smooths the tummy. Comfortable stretch denim that looks polished."
     },
@@ -198,8 +99,8 @@
       "brand": "Dearfoams",
       "category": "Clothing",
       "type": "deal",
-      "offer": "55% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "44% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Real shearling lined suede slippers that are water resistant, so you can step outside to grab the mail. A cozy gift for anyone on your list."
     },
@@ -209,8 +110,8 @@
       "brand": "EverFoams",
       "category": "Clothing",
       "type": "deal",
-      "offer": "63% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "61% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Soft faux fur slippers with a memory foam footbed and non slip soles. An easy, low cost stocking stuffer."
     },
@@ -220,8 +121,8 @@
       "brand": "Lillusory",
       "category": "Clothing",
       "type": "deal",
-      "offer": "43% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "40% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A light, drapey cardigan with pockets that layers over anything. Great for chilly offices and holiday travel."
     },
@@ -242,21 +143,10 @@
       "brand": "Coutgo",
       "category": "Clothing",
       "type": "deal",
-      "offer": "31% off",
+      "offer": "38% off",
       "note": "Price drop",
       "code": null,
       "desc": "Faux suede ankle boots with a comfy 1.5 inch block heel. They go with jeans, dresses and leggings all winter."
-    },
-    {
-      "asin": "B0DCW38YR7",
-      "title": "Trendy Queen Cropped Cardigan",
-      "brand": "Trendy Queen",
-      "category": "Clothing",
-      "type": "deal",
-      "offer": "21% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A soft button front cropped cardigan in over 30 colors. Easy to layer over a tee or dress."
     },
     {
       "asin": "B0F7Z4QZTT",
@@ -264,8 +154,8 @@
       "brand": "Amazon",
       "category": "Electronics",
       "type": "deal",
-      "offer": "57% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "43% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Stream in 4K with Dolby Vision on any TV with an HDMI port, with smarter AI powered search through Alexa. A great stocking stuffer for any TV in the house."
     },
@@ -286,7 +176,7 @@
       "brand": "BolaButty",
       "category": "Electronics",
       "type": "deal",
-      "offer": "17% off",
+      "offer": "33% off",
       "note": "Price drop",
       "code": null,
       "desc": "A small, water resistant speaker with up to 24 hours of battery. An easy, budget friendly gift."
@@ -297,8 +187,8 @@
       "brand": "Fanttik",
       "category": "Tools",
       "type": "deal",
-      "offer": "37% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "33% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A rechargeable precision screwdriver with 50 magnetic bits for phones, laptops, toys and gadgets. A handy gift for anyone who fixes things."
     },
@@ -314,59 +204,15 @@
       "desc": "A powerful 1400 watt blender with a 72 oz pitcher and Auto iQ programs for smoothies, frozen drinks and ice cream. Crushes ice in seconds."
     },
     {
-      "asin": "B01EA5ZI2U",
-      "title": "Braun MultiQuick 5 Hand Blender",
-      "brand": "Braun",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "41% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "An immersion blender for soups, sauces and smoothies right in the pot. Light, easy to clean and comes with a beaker."
-    },
-    {
-      "asin": "B0H42CNF8K",
-      "title": "Cuisinart ICE-90 Ice Cream Maker",
-      "brand": "Cuisinart",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Make ice cream, gelato and sorbet at home with a built in compressor, so there is no bowl to pre freeze. A fun family gift."
-    },
-    {
-      "asin": "B0F85YHQF7",
-      "title": "Breville Paradice 9 Food Processor and Dicer",
-      "brand": "Breville",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "25% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A food processor that also dices onions, peppers and potatoes into even cubes. A big time saver for holiday cooking."
-    },
-    {
       "asin": "B09BDGQYW5",
       "title": "Crock-Pot On The Go Personal Food Warmer",
       "brand": "Crock-Pot",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "36% off",
+      "offer": "25% off",
       "note": "Price drop",
       "code": null,
       "desc": "A plug in lunch box that heats up leftovers at work or on the road. Leak resistant and easy to clean."
-    },
-    {
-      "asin": "B0FKTLDY1P",
-      "title": "Dreo Humidifier with Aroma Tray",
-      "brand": "Dreo",
-      "category": "Home",
-      "type": "deal",
-      "offer": "31% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Adds moisture to dry winter air with a 360 degree mist nozzle, a soft night light and an aromatherapy tray for essential oils."
     },
     {
       "asin": "B0CW87SGMM",
@@ -375,7 +221,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "22% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A portable spot cleaner for carpet, stairs, couches and car seats. Perfect for holiday spills and pet accidents."
     },
@@ -397,7 +243,7 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "63% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "pick": true,
       "desc": "The classic ceramic flat iron that heats up fast to about 400 degrees. Straightens or curls, and makes a great gift at this price."
@@ -408,8 +254,8 @@
       "brand": "Lancome",
       "category": "Beauty",
       "type": "deal",
-      "offer": "53% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "50% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A luxury mascara with a curved silicone wand that lifts and separates lashes without clumps. A rare deep discount on Lancome."
     },
@@ -419,32 +265,10 @@
       "brand": "Laura Geller",
       "category": "Beauty",
       "type": "deal",
-      "offer": "55% off",
+      "offer": "50% off",
       "note": "Price drop",
       "code": null,
       "desc": "A baked powder foundation that color corrects and gives a natural matte finish. A long time bestseller."
-    },
-    {
-      "asin": "B0GS8YKMN3",
-      "title": "medicube Booster Pro 6 in 1 Skin Device",
-      "brand": "medicube",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A rechargeable at home skin care device that uses LED light and microcurrent modes. A viral gift for skincare fans."
-    },
-    {
-      "asin": "B0CM2PPNMW",
-      "title": "medicube Collagen Jelly Cream",
-      "brand": "medicube",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A bouncy jelly face cream with collagen and niacinamide for hydrated, glowy skin."
     },
     {
       "asin": "B00365DABC",
@@ -452,8 +276,8 @@
       "brand": "CeraVe",
       "category": "Beauty",
       "type": "deal",
-      "offer": "48% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "32% off",
+      "note": "Price drop",
       "code": null,
       "desc": "An oil free night moisturizer with hyaluronic acid, niacinamide and ceramides. Dermatologist favorite for all skin types."
     },
@@ -463,8 +287,8 @@
       "brand": "Burt's Bees",
       "category": "Beauty",
       "type": "deal",
-      "offer": "30% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "13% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Six of Burt's Bees classics for lips, hands, feet and cuticles in a gift ready box. An easy stocking stuffer."
     },
@@ -474,32 +298,10 @@
       "brand": "grace and stella",
       "category": "Beauty",
       "type": "deal",
-      "offer": "32% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "14% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Cooling gel eye patches that help with puffiness and tired looking eyes. A fun self care gift."
-    },
-    {
-      "asin": "B0FZXJ2BKL",
-      "title": "Clinique Chubby Stick Tinted Lip Balm",
-      "brand": "Clinique",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "38% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A moisturizing tinted balm with buildable color in over 20 shades. A classic stocking stuffer."
-    },
-    {
-      "asin": "B0B6WJNMGK",
-      "title": "Living Proof Triple Bond Complex Hair Treatment",
-      "brand": "Living Proof",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A weekly leave in treatment and mask that repairs damage, adds moisture and fights frizz."
     },
     {
       "asin": "B0B2RM68G2",
@@ -507,32 +309,10 @@
       "brand": "Biodance",
       "category": "Beauty",
       "type": "deal",
-      "offer": "26% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "16% off",
+      "note": "Price drop",
       "code": null,
       "desc": "The viral overnight hydrogel sheet masks that turn clear as your skin soaks them up. Wake up plump and dewy."
-    },
-    {
-      "asin": "B0FC1WNVMX",
-      "title": "Kindle Scribe Colorsoft",
-      "brand": "Amazon",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "29% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Amazon's color e ink notebook and reader. Write notes, mark up PDFs and read comics in soft color, with weeks of battery."
-    },
-    {
-      "asin": "B0FC1ZS9QZ",
-      "title": "Kindle Scribe, 64GB",
-      "brand": "Amazon",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "29% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A big Kindle you can write on like paper. Great for notes, journaling and reading in one device."
     },
     {
       "asin": "B0C8PR4W22",
@@ -541,7 +321,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Price drop",
       "code": null,
       "desc": "Over ear Beats with noise cancelling, spatial audio and up to 40 hours of battery. Half price is a great gift deal."
     },
@@ -551,8 +331,8 @@
       "brand": "Roku",
       "category": "Electronics",
       "type": "deal",
-      "offer": "33% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "23% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A 50 inch 4K QLED TV for bedrooms or dorms, with Roku streaming built in."
     },
@@ -563,7 +343,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "41% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A smart digital photo frame that shows family photos and works with Alexa. A great gift for grandparents."
     },
@@ -579,24 +359,13 @@
       "desc": "Bose's biggest portable speaker with room filling sound, a rope handle and up to 20 hours of play."
     },
     {
-      "asin": "B0DT1CZ58V",
-      "title": "Marshall Emberton III Speaker",
-      "brand": "Marshall",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "33% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A classic looking pocket speaker with big sound, waterproof build and 32 plus hours of battery."
-    },
-    {
       "asin": "B0D4STT6C2",
       "title": "Beats Pill Speaker",
       "brand": "Beats",
       "category": "Electronics",
       "type": "deal",
-      "offer": "37% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "33% off",
+      "note": "Price drop",
       "code": null,
       "desc": "The redesigned Beats Pill with louder sound, water resistance and up to 24 hours of play."
     },
@@ -607,7 +376,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "39% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A tiny, rugged Bose speaker with a strap, so it clips to bags and bikes. Waterproof."
     },
@@ -618,7 +387,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "23% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "Google's affordable noise cancelling earbuds with a comfy fit. Great with Android phones."
     },
@@ -628,8 +397,8 @@
       "brand": "Shark",
       "category": "Home",
       "type": "deal",
-      "offer": "43% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "15% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Amazon's long time best selling vacuum. Strong suction, and the canister lifts off to clean stairs and furniture."
     },
@@ -640,31 +409,9 @@
       "category": "Home",
       "type": "deal",
       "offer": "44% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A cordless stick vacuum with two brush rolls that grab big and small debris on carpet and floors."
-    },
-    {
-      "asin": "B0HB7C6J6P",
-      "title": "iRobot Roomba Plus 678 Robot Vacuum and Mop",
-      "brand": "iRobot",
-      "category": "Home",
-      "type": "deal",
-      "offer": "33% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A Roomba that vacuums and mops, then empties itself into its base. Set it and forget it."
-    },
-    {
-      "asin": "B0F2JB6XWM",
-      "title": "Hoover CleanSlate XL Portable Carpet Cleaner",
-      "brand": "Hoover",
-      "category": "Home",
-      "type": "deal",
-      "offer": "38% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A spot cleaner for spills on rugs, stairs, couches and car seats. Handy for pets and kids."
     },
     {
       "asin": "B0HDVZK5KP",
@@ -673,20 +420,9 @@
       "category": "Beauty",
       "type": "deal",
       "offer": "22% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "Dyson's smartest hair dryer that lowers heat as it gets close to your scalp to protect your hair."
-    },
-    {
-      "asin": "B0DX753FZV",
-      "title": "Laifen Swift High Speed Hair Dryer",
-      "brand": "Laifen",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A fast, quiet, Dyson style hair dryer at a fraction of the price."
     },
     {
       "asin": "B0GFPWSRP4",
@@ -694,32 +430,10 @@
       "brand": "Quip",
       "category": "Health",
       "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "30% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A slim smart electric toothbrush that tracks your brushing in the app."
-    },
-    {
-      "asin": "B0FKCJNHWB",
-      "title": "Theragun Prime 6th Gen Massage Gun",
-      "brand": "Therabody",
-      "category": "Health",
-      "type": "deal",
-      "offer": "42% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A strong, quiet massage gun for sore muscles after workouts or long days."
-    },
-    {
-      "asin": "B08133HX34",
-      "title": "Breville Barista Pro Espresso Machine",
-      "brand": "Breville",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "26% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "Make cafe style lattes at home. Built in grinder, fast heat up and a steam wand."
     },
     {
       "asin": "B0GT27M1QD",
@@ -727,8 +441,8 @@
       "brand": "Ninja",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "34% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "26% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Two countertop ovens in one, so you can cook a main and a side at the same time. Perfect for holidays."
     },
@@ -739,7 +453,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "36% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A small, colorful pod machine for coffee and espresso at the touch of a button."
     },
@@ -749,21 +463,10 @@
       "brand": "KitchenAid",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "36% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A smart rice and grain cooker with a built in scale that measures water for you."
-    },
-    {
-      "asin": "B0FJHYKFCQ",
-      "title": "Cuisinart FusionPlus 5 Piece Skillet Set",
-      "brand": "Cuisinart",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "47% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Nonstick and stainless skillets in one set for everyday cooking."
     },
     {
       "asin": "B0BMKJFFP1",
@@ -771,7 +474,7 @@
       "brand": "KitchenAid",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "56% off",
+      "offer": "41% off",
       "note": "Price drop",
       "code": null,
       "desc": "A matching set of oven mitt, pot holder and towels. Easy hostess gift."
@@ -793,8 +496,8 @@
       "brand": "Fanttik",
       "category": "Tools",
       "type": "deal",
-      "offer": "34% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "18% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Jump start a dead car battery without another car. Also charges phones."
     },
@@ -805,20 +508,9 @@
       "category": "Tools",
       "type": "deal",
       "offer": "24% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A cordless drill plus bits and accessories. A great first toolkit."
-    },
-    {
-      "asin": "B00143JZ08",
-      "title": "Streamlight MicroStream Pocket Flashlight",
-      "brand": "Streamlight",
-      "category": "Tools",
-      "type": "deal",
-      "offer": "19% off",
       "note": "Price drop",
       "code": null,
-      "desc": "A pen sized, bright flashlight that clips in a pocket. Great stocking stuffer."
+      "desc": "A cordless drill plus bits and accessories. A great first toolkit."
     },
     {
       "asin": "B0GS3RGM75",
@@ -826,54 +518,10 @@
       "brand": "Yale",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "15% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "29% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A keyless touchscreen deadbolt you can lock and unlock from your phone."
-    },
-    {
-      "asin": "B0GFBXNJMP",
-      "title": "TP-Link Deco 7 Pro Wi Fi 7 Mesh System",
-      "brand": "TP-Link",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "38% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "Fast Wi Fi 7 mesh that covers the whole house and kills dead spots."
-    },
-    {
-      "asin": "B0FWDS4W4V",
-      "title": "Ring Floodlight Cam 2K, Wired",
-      "brand": "Ring",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "51% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Bright motion lights plus a 2K camera and siren for the driveway or backyard. Half off."
-    },
-    {
-      "asin": "B0HMYBXCBR",
-      "title": "Chamberlain myQ Smart Garage Video Keypad",
-      "brand": "Chamberlain",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "58% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Open the garage with a code or your phone, and see who is there on video."
-    },
-    {
-      "asin": "B07G95FFN3",
-      "title": "Kasa Smart Plug Power Strip HS300",
-      "brand": "Kasa",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "24% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "Six smart outlets you control one by one from your phone. Great for Christmas lights."
     },
     {
       "asin": "B0DTNKLF1K",
@@ -881,8 +529,8 @@
       "brand": "Wyze",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "32% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "19% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A low cost indoor or outdoor camera with color night vision."
     },
@@ -893,7 +541,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "52% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A kid friendly Alexa clock and speaker for bedtime routines, alarms and music."
     },
@@ -914,32 +562,10 @@
       "brand": "Dan and Darci",
       "category": "Kids",
       "type": "deal",
-      "offer": "38% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "34% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Make your own squishy water pets. A fun craft kit."
-    },
-    {
-      "asin": "B0CG6PVBRL",
-      "title": "Cricut Joy Xtra Bundle",
-      "brand": "Cricut",
-      "category": "Home",
-      "type": "deal",
-      "offer": "35% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A compact cutting machine for cards, labels, iron on and stickers, with starter supplies."
-    },
-    {
-      "asin": "B0C42Y5TPD",
-      "title": "S ZEVZO ET03 Car Jump Starter, 4000A",
-      "brand": "S ZEVZO",
-      "category": "Tools",
-      "type": "code",
-      "offer": "45% off",
-      "note": "Plus a 19% clip coupon on the page. Enter the code at checkout.",
-      "code": "6PMUHUZS",
-      "desc": "A portable jump starter that can start 12V cars and trucks with gas engines up to 8.0L or diesel up to 7.0L, even from a fully dead battery. It doubles as a 74Wh power bank for phones and tablets and has a bright LED flashlight built in. A smart thing to keep in the trunk before winter and an easy gift for new drivers."
     },
     {
       "asin": "B0BQHV84H6",
@@ -947,8 +573,8 @@
       "brand": "BAYKA",
       "category": "Home",
       "type": "deal",
-      "offer": "34% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "30% off",
+      "note": "Price drop",
       "code": null,
       "pick": true,
       "desc": "Amazon's best selling floating shelves. Three matte black wood shelves with hidden brackets that hold up to 22 lb each. Great for books, plants, candles and photos in any room."
@@ -959,34 +585,10 @@
       "brand": "BAYKA",
       "category": "Home",
       "type": "deal",
-      "offer": "36% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "33% off",
+      "note": "Price drop",
       "code": null,
       "desc": "The same popular BAYKA shelves in a warm rustic brown farmhouse finish. Easy install with a level included. Perfect over a TV, bed or toilet."
-    },
-    {
-      "asin": "B0GWYL1WHV",
-      "title": "TONOR 8 Pack Wood Slat Acoustic Panels, Walnut",
-      "brand": "TONOR",
-      "category": "Home",
-      "type": "deal",
-      "offer": "15% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "pick": true,
-      "desc": "Eight walnut wood slat panels, each about 47 by 24 inches, covering roughly 62 square feet. They cut echo and give any room a warm, modern accent wall. Screws are included, or you can use adhesive."
-    },
-    {
-      "asin": "B07L4LVT68",
-      "title": "bubly Sparkling Water, Blackberry, 8 Pack",
-      "brand": "bubly",
-      "category": "Drinks",
-      "type": "fav",
-      "offer": "Simon's pick",
-      "note": "Subscribe & Save available on Amazon",
-      "code": null,
-      "pick": false,
-      "desc": "Crisp, bubbly sparkling water with a real blackberry flavor and zero calories, zero sugar and no sweeteners. Comes in 8 recyclable 12 oz cans and is one of my go to drinks."
     },
     {
       "asin": "B004F9L4EI",
@@ -994,8 +596,8 @@
       "brand": "Vitamix",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "12% off",
+      "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "A powerful 2 HP blender with a 64 oz container and laser cut steel blades. It handles smoothies, frozen fruit, nut butters and even hot soups. Comes with the tamper."
@@ -1006,8 +608,8 @@
       "brand": "Amazon",
       "category": "Electronics",
       "type": "deal",
-      "offer": "64% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "56% off",
+      "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "Stream in 4K with HDR10+ on any TV with an HDMI port. Netflix, Prime Video, Disney+, YouTube and thousands more apps in one place, with Alexa voice search."
@@ -1018,8 +620,8 @@
       "brand": "Ring",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "61% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "60% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Sharp 2K video with up to 6x zoom, so you can see who's at the door from your phone. Talk to visitors live and get alerts when motion is detected. Runs on a rechargeable battery, no wiring needed."
     },
@@ -1040,8 +642,8 @@
       "brand": "Keurig",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "45% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "36% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A compact pod coffee maker that brews 8, 10 or 12 oz cups in minutes. The Strong button makes a bolder cup, and the 42 oz reservoir brews about 4 cups before refilling."
     },
@@ -1052,31 +654,9 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Price drop",
       "code": null,
       "desc": "Ultralight on ear wireless headphones with rich Beats sound and personalized spatial audio. Plush cushions and an adjustable fit for all day comfort, with up to 50 hours of battery life."
-    },
-    {
-      "asin": "B00AHAWWO0",
-      "title": "Crest 3D Whitestrips Professional Effects",
-      "brand": "Crest",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "35% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "At home whitening strips from the top dentist recommended brand. 22 treatments with a no slip grip that whiten teeth up to 19 levels while staying enamel safe."
-    },
-    {
-      "asin": "B0F5FHFSTT",
-      "title": "Amazon Kids Tablet 11, Ages 6 to 12",
-      "brand": "Amazon",
-      "category": "Kids",
-      "type": "deal",
-      "offer": "39% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "An 11 inch kids tablet with a sharp 2.5K screen and 8 GB of RAM for ages 6 to 12. Includes a protective case, a year of ad free Kids+ content and easy parental controls."
     },
     {
       "asin": "B00005UP2K",
@@ -1095,7 +675,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "50% off",
+      "offer": "27% off",
       "note": "Price drop",
       "code": null,
       "desc": "A Wi Fi touchscreen thermostat you can control from your phone or with Alexa. Set a 7 day schedule, match the screen color to your room and save on energy bills."
@@ -1112,46 +692,13 @@
       "desc": "One car seat for about 10 years. It goes from rear facing to forward facing to high back and backless booster, from 4 to 120 lb, with a harness and headrest that adjust together."
     },
     {
-      "asin": "B0F891S3KK",
-      "title": "Cideny Auto Close Baby Gate, 29 to 40 inch",
-      "brand": "Cideny",
-      "category": "Baby",
-      "type": "deal",
-      "offer": "20% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A pressure mounted baby and pet gate that fits openings from 29 to 40 inches. It closes by itself, has a dual lock, installs with no tools and has a low threshold for strollers."
-    },
-    {
-      "asin": "B0GVRNXXWW",
-      "title": "Momcozy Portable Bottle Warmer and Cooler Set",
-      "brand": "Momcozy",
-      "category": "Baby",
-      "type": "deal",
-      "offer": "20% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A travel set for feeding on the go: a cooler that keeps breast milk cold for over 24 hours plus a fast, gentle bottle warmer. Small enough to fit in a diaper bag."
-    },
-    {
-      "asin": "B0DSW7R4VN",
-      "title": "WOLFBOX MegaFlow 50 Electric Air Duster",
-      "brand": "WOLFBOX",
-      "category": "Tools",
-      "type": "deal",
-      "offer": "27% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A rechargeable electric air duster that spins up to 110,000 RPM with 3 speeds. It replaces canned air for keyboards, PCs, cars and more, and comes with 4 nozzles."
-    },
-    {
       "asin": "B0DJY3RXMD",
       "title": "FYY Extra Large Food Warming Mat",
       "brand": "FYY",
       "category": "Kitchen",
-      "type": "coupon",
-      "offer": "29% off",
-      "note": "Clip the coupon on the product page",
+      "type": "deal",
+      "offer": "25% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A roll up silicone warming mat that keeps food hot on the counter, with room for about 8 plates. Choose from 7 heat levels and a timer up to 6 hours. Perfect for holiday dinners."
     },
@@ -1162,7 +709,7 @@
       "category": "Kids",
       "type": "deal",
       "offer": "15% off",
-      "note": "Cyber Monday deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A cedar wood playhouse with a play kitchen, snack bar, half door, toy phone and working doorbell. Big windows let parents keep an eye on things, and it has a 5 year warranty."
     },
@@ -1172,22 +719,10 @@
       "brand": "Sony",
       "category": "Electronics",
       "type": "deal",
-      "offer": "26% off",
-      "note": "Cyber Monday deal",
+      "offer": "24% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Sony's newest flagship noise cancelling headphones, with a faster processor and 12 microphones for even quieter listening. Tuned with mastering engineers and built for clear calls."
-    },
-    {
-      "asin": "B0FCMNKFFX",
-      "title": "Breville Smart Oven Air Fryer Pro, Black Truffle",
-      "brand": "Breville",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "25% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "pick": false,
-      "desc": "A countertop oven that roasts, bakes, air fries and dehydrates. Five smart heating elements and a two speed convection fan cook evenly and crisp up fries without a separate air fryer."
     },
     {
       "asin": "B0DFNFX2K7",
@@ -1195,23 +730,11 @@
       "brand": "Amazon",
       "category": "Electronics",
       "type": "deal",
-      "offer": "39% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "17% off",
+      "note": "Price drop",
       "code": null,
       "pick": true,
       "desc": "A 55 inch 4K smart TV with HDR10+, Wi Fi 6 and a fast quad core processor. Fire TV and an Alexa voice remote are built in, so all your streaming apps are ready to go."
-    },
-    {
-      "asin": "B091G64GVK",
-      "title": "Amazon eero Pro 6E Mesh Wi Fi System",
-      "brand": "eero",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "pick": false,
-      "desc": "A mesh Wi Fi system that blankets up to 6,000 square feet with fast, steady coverage. Supports internet plans up to 2.5 Gbps, so the whole family can stream and game without dead spots."
     },
     {
       "asin": "B003OXNBYC",
@@ -1220,7 +743,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "30% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "The sturdy metal KitchenAid tilt head mixer in a smaller 4.5 quart size, with 10 speeds. Mixes up to 8 dozen cookies in one batch, and the steel bowl is dishwasher safe."
@@ -1274,40 +797,16 @@
       "desc": "A fast absorbing body lotion with shea butter and vitamin E for 24 hours of moisture. Non greasy, with the cozy vanilla cashmere scent that went viral."
     },
     {
-      "asin": "B0F3DPXQP1",
-      "title": "Yankee Candle Balsam and Cedar, 22 oz Jar",
-      "brand": "Yankee Candle",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "40% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "pick": false,
-      "desc": "The classic Christmas tree scent of pine balsam and cedarwood in a large jar candle. Burns for up to 150 hours and makes an easy hostess gift."
-    },
-    {
       "asin": "B0G2T5PP7W",
       "title": "LEGO Up Scaled Santa Minifigure 40820",
       "brand": "LEGO",
       "category": "Christmas",
       "type": "deal",
-      "offer": "30% off",
+      "offer": "20% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "A big buildable Santa styled like a classic LEGO minifigure, with his red suit and fluffy white beard. Fun to build together, then display all season."
-    },
-    {
-      "asin": "B0G2KJ8V5R",
-      "title": "LEGO Snowman Ornaments 40812",
-      "brand": "LEGO",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Price drop",
-      "code": null,
-      "pick": false,
-      "desc": "Build two cute LEGO snowmen, one in a top hat with a candy cane and one in glasses and a beanie, then hang them on the tree. A great stocking stuffer."
     },
     {
       "asin": "B009LA2DAU",
@@ -1315,7 +814,7 @@
       "brand": "National Tree Company",
       "category": "Christmas",
       "type": "deal",
-      "offer": "43% off",
+      "offer": "70% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -1327,8 +826,8 @@
       "brand": "National Tree Company",
       "category": "Christmas",
       "type": "deal",
-      "offer": "65% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "64% off",
+      "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "A full, lifelike 9 foot artificial fir with a wide 66 inch base for big rooms and high ceilings. Unlit so you can use your own lights, with hinged branches for easy setup."
@@ -1339,7 +838,7 @@
       "brand": "Best Choice Products",
       "category": "Christmas",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "20% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -1363,8 +862,8 @@
       "brand": "Dazzle Bright",
       "category": "Christmas",
       "type": "deal",
-      "offer": "50% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "47% off",
+      "note": "Price drop",
       "code": null,
       "pick": false,
       "desc": "A long 100 foot string with 300 LEDs and 8 light modes, from steady glow to twinkle. Safe low voltage, water resistant and connects up to 4 strings."
@@ -1375,7 +874,7 @@
       "brand": "UMEEUTOO",
       "category": "Christmas",
       "type": "deal",
-      "offer": "28% off",
+      "offer": "17% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -1387,7 +886,7 @@
       "brand": "COMIN",
       "category": "Christmas",
       "type": "deal",
-      "offer": "31% off",
+      "offer": "22% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -1418,24 +917,12 @@
       "desc": "A Hallmark ornament of the Sorting Hat sitting on scarves from all four Hogwarts houses. A fun gift for any Harry Potter fan."
     },
     {
-      "asin": "B07XMDMYL9",
-      "title": "JOYIN 6 Pack Knit Christmas Stockings, 18 inch",
-      "brand": "JOYIN",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "27% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "pick": false,
-      "desc": "Six large cable knit stockings in cozy holiday patterns like snowflakes, reindeer and snowmen. Thick, stretchy yarn holds plenty of stocking stuffers for the whole family."
-    },
-    {
       "asin": "B081665FNX",
       "title": "Lighted Star Tree Topper with Snowflake Projector",
       "brand": "DG Direct",
       "category": "Christmas",
       "type": "deal",
-      "offer": "30% off",
+      "offer": "27% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -1481,21 +968,10 @@
       "brand": "JBL",
       "category": "Electronics",
       "type": "deal",
-      "offer": "44% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "The 2026 Tune 730BT uses larger 40mm drivers and Bluetooth 6.0 for a strong, stable connection. App EQ presets and two call mics round it out. Great for music lovers on a budget."
-    },
-    {
-      "asin": "B07QK2SPP7",
-      "title": "JBL Flip 5 Waterproof Bluetooth Speaker",
-      "brand": "JBL",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "30% off",
+      "offer": "50% off",
       "note": "Price drop",
       "code": null,
-      "desc": "A compact, fully waterproof speaker that fits in a bag or cup holder and still fills a room. A classic gift that works for almost anyone."
+      "desc": "The 2026 Tune 730BT uses larger 40mm drivers and Bluetooth 6.0 for a strong, stable connection. App EQ presets and two call mics round it out. Great for music lovers on a budget."
     },
     {
       "asin": "B0CTNWBT1Z",
@@ -1504,7 +980,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "36% off",
-      "note": "Limited time deal, selling fast",
+      "note": "Price drop",
       "code": null,
       "desc": "A pocket sized waterproof and dustproof speaker with a clip loop for backpacks. Small enough for a stocking and loud enough for a bedroom or desk."
     },
@@ -1518,17 +994,6 @@
       "note": "Price drop",
       "code": null,
       "desc": "A portable party speaker with powerful woofers, a built in light show that moves with the music and about 15 hours of battery. Ideal for holiday parties and family get togethers."
-    },
-    {
-      "asin": "B09VMPBBY5",
-      "title": "JBL PartyBox Encore Essential, 100W",
-      "brand": "JBL",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "40% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A 100 watt party speaker with deep bass and a ring light show that pulses to the beat. It runs on battery for hours, so the music can go wherever the party goes."
     },
     {
       "asin": "B0F1H9CTPQ",
@@ -1547,8 +1012,8 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "50% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "38% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Noise cancelling earbuds from Anker with LDAC hi res audio and real time translation for over 100 languages. Handy for travelers and language learners."
     },
@@ -1558,8 +1023,8 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "49% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "46% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Affordable noise cancelling earbuds with a clever charging case that doubles as a phone stand. Transparency mode lets you hear what is around you."
     },
@@ -1591,8 +1056,8 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "39% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "36% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Budget friendly over ear headphones with hybrid active noise cancelling and a battery that lasts for days. A good first pair of noise cancelling headphones."
     },
@@ -1613,8 +1078,8 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "35% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "31% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A big 80 watt outdoor speaker with punchy bass, about 24 hours of playtime and a USB port that charges your phone. Built for the backyard and the beach."
     },
@@ -1657,7 +1122,7 @@
       "brand": "Garmin",
       "category": "Electronics",
       "type": "deal",
-      "offer": "43% off",
+      "offer": "44% off",
       "note": "Price drop",
       "code": null,
       "desc": "A health and fitness GPS watch with a colorful AMOLED display, sleep coaching and Body Battery energy tracking. Battery lasts up to about 11 days."
@@ -1669,7 +1134,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "36% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A large screen Android tablet for streaming, notes and schoolwork, with S Pen support. A strong value for students and families."
     },
@@ -1680,7 +1145,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "33% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "An everyday family tablet with fast charging, long battery life and expandable storage. Good for browsing, video calls and streaming."
     },
@@ -1702,20 +1167,9 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "38% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A lightweight wireless gaming headset with RGB lighting and a detachable mic. Very comfortable for long play sessions."
-    },
-    {
-      "asin": "B0CYWD9PSM",
-      "title": "Turtle Beach Stealth 600 Wireless Headset",
-      "brand": "Turtle Beach",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "27% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A wireless multiplatform gaming headset for PS5 and PC with long battery life and a flip to mute mic."
     },
     {
       "asin": "B0C1KPXPM9",
@@ -1724,7 +1178,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "42% off",
-      "note": "Price drop",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A 34 inch ultrawide WQHD monitor with HDR10 and a 100Hz refresh rate. Great for working with many windows open or for immersive games."
     },
@@ -1735,7 +1189,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "43% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A robot vacuum and roller mop with strong suction for pet hair and a station that empties the bin and washes the mop. Very hands free cleaning."
     },
@@ -1745,8 +1199,8 @@
       "brand": "eufy",
       "category": "Home",
       "type": "deal",
-      "offer": "38% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "31% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A powerful robot vacuum and mop with fine filtration that is certified asthma and allergy friendly. A good fit for homes with kids or pets."
     },
@@ -1757,7 +1211,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "33% off",
-      "note": "Cyber Monday deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "Three wireless outdoor cameras with 2K video and rechargeable batteries plus a yard sign. Smart alerts let you know about people, cars and packages."
     },
@@ -1778,8 +1232,8 @@
       "brand": "iClever",
       "category": "Kids",
       "type": "deal",
-      "offer": "47% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "42% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Volume limited wired headphones for kids with a mic for online school and a share port so two kids can listen together."
     },
@@ -1789,21 +1243,10 @@
       "brand": "iClever",
       "category": "Kids",
       "type": "deal",
-      "offer": "43% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "40% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Wireless kids headphones with fun LED lights, volume limits and a very long battery that lasts for weeks of use. Great for road trips and flights."
-    },
-    {
-      "asin": "B0CF4H85PM",
-      "title": "MOOKA True HEPA Air Purifier, Large Room",
-      "brand": "MOOKA",
-      "category": "Home",
-      "type": "deal",
-      "offer": "24% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A large room air purifier with a pre filter, true HEPA filter and carbon layer that trap dust, pet dander and odors. Rated for rooms up to about 1,000 square feet."
     },
     {
       "asin": "B0HC3GHYG5",
@@ -1811,21 +1254,10 @@
       "brand": "GoodBaby",
       "category": "Baby",
       "type": "deal",
-      "offer": "32% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "34% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A video baby monitor with a 6 inch screen that works right out of the box with no WiFi, app or account, so there is nothing to hack. Long battery life and long range for moving around the house."
-    },
-    {
-      "asin": "B0GYX44JK1",
-      "title": "WONDBORN Portable Bottle Warmer Ultra",
-      "brand": "WONDBORN",
-      "category": "Baby",
-      "type": "deal",
-      "offer": "23% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A cordless travel bottle warmer that heats water or milk to body temperature in minutes. The wide opening makes it easy to clean and it is dishwasher safe."
     },
     {
       "asin": "B0DG2DJCN9",
@@ -1833,32 +1265,10 @@
       "brand": "RELIDOL",
       "category": "Kids",
       "type": "deal",
-      "offer": "32% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "29% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A beginner friendly folding drone with an adjustable 1080P camera and two batteries for longer flying time. A fun gift for older kids and first time pilots."
-    },
-    {
-      "asin": "B0GXK8S8X3",
-      "title": "HHT Glass Electric Tea Maker with Infuser",
-      "brand": "HHT",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "36% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A borosilicate glass kettle with a tea infuser and precise temperature control for green, black or herbal tea. It also works as a regular hot water kettle."
-    },
-    {
-      "asin": "B0GSPLGF4H",
-      "title": "SEIGA Sonic Electric Toothbrush",
-      "brand": "SEIGA",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "25% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A rechargeable sonic toothbrush with 5 modes, 3 intensity levels and up to about 60 days per charge. USB C charging makes it easy to travel with."
     },
     {
       "asin": "B0D969K4X6",
@@ -1866,8 +1276,8 @@
       "brand": "KOIOS",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "26% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "23% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A 500 watt food chopper with two 8 cup bowls, one glass and one stainless, so you can keep meat and veggies separate. Two speeds for chopping, mincing and pureeing."
     },
@@ -1877,8 +1287,8 @@
       "brand": "Wavytalk",
       "category": "Beauty",
       "type": "deal",
-      "offer": "34% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "27% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A powerful 1875 watt ionic dryer that cuts drying time and tames frizz. The diffuser makes it a favorite for curly and wavy hair."
     },
@@ -1899,21 +1309,10 @@
       "brand": "JUDRIZQ",
       "category": "Home",
       "type": "deal",
-      "offer": "52% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "42% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A soft faux fur heated throw with a fleece back and safety certification. Cozy for movie nights and an easy holiday gift."
-    },
-    {
-      "asin": "B0HGX9JZR3",
-      "title": "LOFTILLA Mini Massage Gun with Heat",
-      "brand": "LOFTILLA",
-      "category": "Health",
-      "type": "deal",
-      "offer": "37% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A small, light massage gun with a heated metal head and 6 speeds. It fits in a gym bag and is easy to hold with one hand."
     },
     {
       "asin": "B0F8NT5BB6",
@@ -1921,8 +1320,8 @@
       "brand": "Baseus",
       "category": "Electronics",
       "type": "deal",
-      "offer": "43% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "34% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A magnetic power bank that snaps onto MagSafe iPhones and charges wirelessly at up to 15 watts, with a USB C port for a second device. A handy stocking stuffer."
     },
@@ -1932,7 +1331,7 @@
       "brand": "KopBeau",
       "category": "Home",
       "type": "deal",
-      "offer": "13% off",
+      "offer": "25% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 1500 watt ceramic space heater with an adjustable thermostat and high, low and fan modes. Warms a bedroom or office quickly."
@@ -1942,9 +1341,9 @@
       "title": "3 in 1 Desk Heater and Mug Warmer",
       "brand": "Fanqiebros",
       "category": "Home",
-      "type": "coupon",
-      "offer": "Clip coupon",
-      "note": "Clip the coupon on the product page",
+      "type": "deal",
+      "offer": "40% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A small desk heater that also keeps your mug warm and works as a fan. Nice for a chilly home office or dorm."
     },
@@ -1954,8 +1353,8 @@
       "brand": "KANWITY",
       "category": "Tools",
       "type": "deal",
-      "offer": "37% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "17% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A portable air pump with a built in battery that also runs from your car outlet. Set the pressure and it stops on its own. Good to keep in the trunk."
     },
@@ -1965,8 +1364,8 @@
       "brand": "Geek Chef",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "33% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "27% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A slim toaster with a touch screen for picking bread type and shade, plus four extra wide slots for bagels and thick bread."
     },
@@ -1982,92 +1381,15 @@
       "desc": "A motorized stand that slowly spins your tree so every side shows off its ornaments. Fits trees up to 7.5 feet and has outlets for your lights."
     },
     {
-      "asin": "B0GY7KFVWX",
-      "title": "HOSHANHO 7 Piece Knife Set with Magnetic Block",
-      "brand": "HOSHANHO",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "47% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A high carbon steel knife set with chef, bread and santoku knives on a magnetic block. A great gift for someone who loves to cook."
-    },
-    {
-      "asin": "B08BLJGJ6V",
-      "title": "1 BY ONE Automatic Record Player with Speakers",
-      "brand": "1 BY ONE",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "27% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "An all in one turntable with built in speakers and a fully automatic tonearm, so it is easy for beginners. Plug it in and start playing vinyl."
-    },
-    {
-      "asin": "B0D5R6WWPZ",
-      "title": "Kids Pottery Wheel Craft Kit",
-      "brand": "Aujazyble",
-      "category": "Kids",
-      "type": "deal",
-      "offer": "28% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A kid sized pottery wheel kit with air dry clay, tools and paints for ages 6 and up. A creative screen free gift."
-    },
-    {
       "asin": "B0C27FG8L9",
       "title": "Funistree Candle Warmer Lamp with Timer",
       "brand": "Funistree",
       "category": "Home",
       "type": "deal",
-      "offer": "31% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "13% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A dimmable lamp that melts your jar candle from the top so you get the scent without a flame. A built in timer turns it off for you."
-    },
-    {
-      "asin": "B0F8MSC15T",
-      "title": "DIY Snowman Clay Craft Kit, 9 Pack",
-      "brand": "RoseFog",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "21% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "Nine little kits of soft air dry clay with hats, noses and eyes to build your own snowmen. An easy stocking stuffer and a fun holiday craft for kids."
-    },
-    {
-      "asin": "B0F3BB8D37",
-      "title": "Blink Mini 2K+ Indoor Camera",
-      "brand": "Blink",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "60% off",
-      "note": "Cyber Monday deal",
-      "code": null,
-      "desc": "A small plug in camera with sharp 2K video for checking on pets, kids or the front room. Easy setup in the Blink app."
-    },
-    {
-      "asin": "B0FWDSZ6Q2",
-      "title": "Ring Outdoor Cam 2K",
-      "brand": "Ring",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "51% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A weather ready outdoor camera with wide angle 2K video so you can see more of your yard or driveway. Get alerts and talk through it from your phone."
-    },
-    {
-      "asin": "B0FKH2BKP5",
-      "title": "VACASSO A9 Car Jump Starter, 4000A",
-      "brand": "VACASSO",
-      "category": "Tools",
-      "type": "deal",
-      "offer": "35% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A portable jump starter for 12V cars and trucks with a built in flashlight and USB charging for phones. A smart thing to keep in the trunk this winter."
     },
     {
       "asin": "B0HF874MLP",
@@ -2075,21 +1397,10 @@
       "brand": "SUPVAN",
       "category": "Home",
       "type": "deal",
-      "offer": "33% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "25% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A compact label maker with a built in keyboard that also prints from your phone over Bluetooth. Great for organizing pantries, school supplies and storage bins."
-    },
-    {
-      "asin": "B0HB9VPGN3",
-      "title": "NIIMBOT D110 Mini Label Maker",
-      "brand": "NIIMBOT",
-      "category": "Home",
-      "type": "deal",
-      "offer": "20% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A pocket size thermal label maker that prints from a phone app with no ink needed. Handy for labeling kids school items and home storage."
     },
     {
       "asin": "B0H56LHS3S",
@@ -2097,8 +1408,8 @@
       "brand": "Jokpux",
       "category": "Beauty",
       "type": "deal",
-      "offer": "46% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "33% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A rechargeable sonic toothbrush with several cleaning modes and 8 brush heads, so one box can cover a whole family for a while."
     },
@@ -2119,8 +1430,8 @@
       "brand": "LISEN",
       "category": "Electronics",
       "type": "deal",
-      "offer": "22% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "18% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A very thin 5000mAh power bank that slips into a pocket or wallet sized spot in your bag. Good for topping up a phone on the go."
     },
@@ -2131,7 +1442,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "29% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A magnetic power bank that charges newer iPhones wirelessly at up to 25 watts and can fast charge other devices over USB C."
     },
@@ -2141,8 +1452,8 @@
       "brand": "Vamvo",
       "category": "Electronics",
       "type": "deal",
-      "offer": "31% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "29% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A home projector with WiFi, Bluetooth and auto keystone so the picture squares itself up. Fun for backyard movie nights and kids sleepovers."
     },
@@ -2152,21 +1463,10 @@
       "brand": "Soohow",
       "category": "Home",
       "type": "deal",
-      "offer": "21% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "36% off",
+      "note": "Price drop",
       "code": null,
       "desc": "An ergonomic desk chair with lumbar support and armrests that flip up so it tucks under a desk. Good for home offices and homework spaces."
-    },
-    {
-      "asin": "B085DV8T75",
-      "title": "Owala FreeSip Water Bottle, 24 oz",
-      "brand": "Owala",
-      "category": "Kitchen",
-      "type": "best",
-      "offer": "Best seller",
-      "note": "On Amazon's Best Sellers list today",
-      "code": null,
-      "desc": "The popular insulated bottle that lets you sip through the built in straw or tip it back to drink from the spout. Locks to stay leakproof and keeps drinks cold for hours."
     },
     {
       "asin": "B07PQFT83F",
@@ -2213,15 +1513,169 @@
       "desc": "The popular 40 oz insulated tumbler with a handle and a lid that lets you sip through a straw or drink from the opening. It fits most cup holders and keeps drinks cold for hours."
     },
     {
+      "asin": "B003MAEC1I",
+      "title": "National Tree Company 9 ft Prelit Carolina Pine Garland",
+      "brand": "National Tree Company",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "66% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A nine foot artificial pine garland that comes with lights already strung through it. Drape it over a mantel, stair rail or doorway for an easy holiday look."
+    },
+    {
+      "asin": "B0G2T2Q1RH",
+      "title": "LEGO Festive Gingerbread House",
+      "brand": "LEGO",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "30% off",
+      "note": "Price drop",
+      "code": null,
+      "desc": "A small LEGO building set that makes a cheerful gingerbread house. It is a fun holiday project for kids and families and looks nice on a shelf afterward."
+    },
+    {
+      "asin": "B0DQWQM2QF",
+      "title": "Hallmark Peanuts Charlie Brown Ornament",
+      "brand": "Hallmark",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "27% off",
+      "note": "Price drop",
+      "code": null,
+      "desc": "A Hallmark ornament showing Charlie Brown kneeling beside his famous little tree. A sweet keepsake for Peanuts fans of any age."
+    },
+    {
+      "asin": "B00F424DHK",
+      "title": "National Tree Company 6.5 ft Kingswood Fir Slim Tree",
+      "brand": "National Tree Company",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "55% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A slim, unlit artificial fir that fits tight corners and smaller rooms. Add your own lights and ornaments to make it yours."
+    },
+    {
+      "asin": "B0H1D5B31M",
+      "title": "SHareconn 7 ft Prelit Christmas Tree",
+      "brand": "SHareconn",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "44% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A seven foot artificial tree with built in LED lights that can switch between warm white and multicolor. A good pick for families who want a full tree with easy setup."
+    },
+    {
+      "asin": "B08LZ6PXPH",
+      "title": "Yaheetech 6 ft Prelit Flocked Christmas Tree",
+      "brand": "Yaheetech",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "40% off",
+      "note": "Price drop",
+      "code": null,
+      "desc": "A six foot tree with a snowy flocked finish and 250 lights already attached. It gives a cozy winter look without any extra decorating."
+    },
+    {
+      "asin": "B01IQDWKV4",
+      "title": "National Tree Company 24 in Prelit Colonial Fir Wreath",
+      "brand": "National Tree Company",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "44% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A two foot artificial fir wreath with lights built in. Hang it on the front door or above the fireplace to welcome guests."
+    },
+    {
+      "asin": "B0HBBF1QK5",
+      "title": "Minetom Velvet Christmas Stockings, 6 Pack",
+      "brand": "Minetom",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "24% off",
+      "note": "Limited time deal plus a clip coupon",
+      "code": null,
+      "desc": "A set of six soft velvet stockings in classic red and white, about 20 inches long. Enough for the whole family to hang on the mantel."
+    },
+    {
+      "asin": "B0FC6BXZFK",
+      "title": "Felt Christmas Stockings, 12 Pack",
+      "brand": "SORANGEUN",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "20% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A dozen 19 inch felt stockings sold together. Handy for classrooms, parties or large families who need plenty of stockings."
+    },
+    {
+      "asin": "B0CDFCK8PC",
+      "title": "Best Choice Products Nativity JOY Yard Sign",
+      "brand": "Best Choice Products",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "46% off",
+      "note": "Price drop",
+      "code": null,
+      "desc": "A 46 inch outdoor JOY sign with a nativity scene worked into the letters. It brings a meaningful touch to the front yard."
+    },
+    {
+      "asin": "B08998T2P6",
+      "title": "Brizled Smart Outdoor Christmas Lights, 66 ft",
+      "brand": "Brizled",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "41% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A 66 foot string of 200 LED lights that you can control from your phone. Change colors and effects for the roofline, trees or porch."
+    },
+    {
+      "asin": "B0H2PK16YN",
+      "title": "Prelit 9 ft Christmas Garland with Pine Cones",
+      "brand": "Chenxiyu",
+      "category": "Christmas",
+      "type": "deal",
+      "offer": "26% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A nine foot garland decorated with pine cones and red berries plus 50 LED lights with several modes. Works well on mantels, staircases and entryways."
+    },
+    {
       "asin": "B0H4X1SBC7",
-      "title": "HydroJug Traveler Insulated Bottle, 40 oz",
+      "title": "HydroJug Traveler 40 oz Insulated Bottle",
       "brand": "HydroJug",
+      "category": "Kitchen",
+      "type": "deal",
+      "offer": "25% off",
+      "note": "Limited time deal",
+      "code": null,
+      "desc": "A large insulated bottle with a carry handle that keeps drinks cold for hours. It fits most car cup holders, so it suits busy days on the go."
+    },
+    {
+      "asin": "B07B6ZN7P8",
+      "title": "LeapFrog Learning Friends 100 Words Book",
+      "brand": "LeapFrog",
+      "category": "Kids",
+      "type": "best",
+      "offer": "Best seller",
+      "note": "On Amazon's Best Sellers list today",
+      "code": null,
+      "desc": "An interactive picture book that says words out loud when little ones press the pages. It teaches 100 everyday words in English and Spanish for toddlers."
+    },
+    {
+      "asin": "B085DTZQNZ",
+      "title": "Owala FreeSip Water Bottle, 24 oz",
+      "brand": "Owala",
       "category": "Kitchen",
       "type": "best",
       "offer": "Best seller",
       "note": "On Amazon's Best Sellers list today",
       "code": null,
-      "desc": "A big insulated bottle with a handle and a non slip base that is built to stay put and not leak. Great for anyone trying to drink more water."
+      "desc": "A stainless steel insulated bottle with a spout you can sip from or tilt back and drink. A popular gift for students, commuters and anyone trying to drink more water."
     }
   ]
 }
