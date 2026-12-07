@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:45:00-05:00",
+  "updated": "2026-12-07T07:50:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -20,7 +20,7 @@
       "brand": "Google",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "11% off",
+      "offer": "14% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -32,7 +32,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "24% off",
+      "offer": "22% off",
       "note": "Price drop",
       "code": null,
       "desc": "A slim Wi Fi thermostat from Honeywell with an easy app and voice control through Alexa or Google. Build heating and cooling schedules in a few taps and check the temperature from anywhere."
@@ -43,7 +43,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "24% off",
+      "offer": "18% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 7 day programmable touchscreen thermostat with geofencing, so it adjusts when you leave and come home. Alexa ready and ENERGY STAR certified. Needs a C wire."
@@ -54,7 +54,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "26% off",
+      "offer": "14% off",
       "note": "Price drop",
       "code": null,
       "desc": "The white version of Honeywell's slim Wi Fi thermostat. Works with conventional and heat pump systems, with app and voice control."
@@ -65,7 +65,7 @@
       "brand": "Levi's",
       "category": "Clothing",
       "type": "deal",
-      "offer": "33% off",
+      "offer": "44% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -77,7 +77,7 @@
       "brand": "Levi's",
       "category": "Clothing",
       "type": "deal",
-      "offer": "29% off",
+      "offer": "30% off",
       "note": "Price drop",
       "code": null,
       "desc": "High rise, roomy baggy jeans with a cinched back waist for a relaxed but flattering fit. On trend and easy to dress up or down."
@@ -209,7 +209,7 @@
       "brand": "Crock-Pot",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "18% off",
       "note": "Price drop",
       "code": null,
       "desc": "A plug in lunch box that heats up leftovers at work or on the road. Leak resistant and easy to clean."
@@ -231,7 +231,7 @@
       "brand": "Dyson",
       "category": "Home",
       "type": "deal",
-      "offer": "29% off",
+      "offer": "36% off",
       "note": "Price drop",
       "code": null,
       "desc": "Dyson's slim wet floor cleaner that picks up wet and dry messes in one pass on hard floors. Light and easy to steer under furniture."
@@ -304,23 +304,12 @@
       "desc": "Cooling gel eye patches that help with puffiness and tired looking eyes. A fun self care gift."
     },
     {
-      "asin": "B0B2RM68G2",
-      "title": "Biodance Bio Collagen Real Deep Mask, 4 Pack",
-      "brand": "Biodance",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "16% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "The viral overnight hydrogel sheet masks that turn clear as your skin soaks them up. Wake up plump and dewy."
-    },
-    {
       "asin": "B0C8PR4W22",
       "title": "Beats Studio Pro Wireless Headphones",
       "brand": "Beats",
       "category": "Electronics",
       "type": "deal",
-      "offer": "50% off",
+      "offer": "34% off",
       "note": "Price drop",
       "code": null,
       "desc": "Over ear Beats with noise cancelling, spatial audio and up to 40 hours of battery. Half price is a great gift deal."
@@ -392,17 +381,6 @@
       "desc": "Google's affordable noise cancelling earbuds with a comfy fit. Great with Android phones."
     },
     {
-      "asin": "B08TT4YHG1",
-      "title": "Shark Navigator Lift Away Upright Vacuum",
-      "brand": "Shark",
-      "category": "Home",
-      "type": "deal",
-      "offer": "15% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "Amazon's long time best selling vacuum. Strong suction, and the canister lifts off to clean stairs and furniture."
-    },
-    {
       "asin": "B0G2CZDDJ5",
       "title": "Bissell PowerClean DualBrush Stick Vacuum",
       "brand": "Bissell",
@@ -419,7 +397,7 @@
       "brand": "Dyson",
       "category": "Beauty",
       "type": "deal",
-      "offer": "22% off",
+      "offer": "26% off",
       "note": "Price drop",
       "code": null,
       "desc": "Dyson's smartest hair dryer that lowers heat as it gets close to your scalp to protect your hair."
@@ -445,17 +423,6 @@
       "note": "Price drop",
       "code": null,
       "desc": "Two countertop ovens in one, so you can cook a main and a side at the same time. Perfect for holidays."
-    },
-    {
-      "asin": "B0DVNXZDBT",
-      "title": "Nespresso Vertuo Pop+ by Breville",
-      "brand": "Nespresso",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "36% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A small, colorful pod machine for coffee and espresso at the touch of a button."
     },
     {
       "asin": "B0CS6WVLJ7",
@@ -511,17 +478,6 @@
       "note": "Price drop",
       "code": null,
       "desc": "A cordless drill plus bits and accessories. A great first toolkit."
-    },
-    {
-      "asin": "B0GS3RGM75",
-      "title": "Yale Assure Lock 2 Touchscreen Wi Fi Deadbolt",
-      "brand": "Yale",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "29% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A keyless touchscreen deadbolt you can lock and unlock from your phone."
     },
     {
       "asin": "B0DTNKLF1K",
@@ -596,7 +552,7 @@
       "brand": "Vitamix",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "12% off",
+      "offer": "13% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -631,7 +587,7 @@
       "brand": "Dyson",
       "category": "Home",
       "type": "deal",
-      "offer": "55% off",
+      "offer": "60% off",
       "note": "Price drop",
       "code": null,
       "desc": "A lightweight cordless vacuum with up to 40 minutes of run time. The Motorbar head cleans every floor type and untangles hair as it goes, and a mini brush handles stairs and couches."
@@ -675,7 +631,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "27% off",
+      "offer": "31% off",
       "note": "Price drop",
       "code": null,
       "desc": "A Wi Fi touchscreen thermostat you can control from your phone or with Alexa. Set a 7 day schedule, match the screen color to your room and save on energy bills."
@@ -719,7 +675,7 @@
       "brand": "Sony",
       "category": "Electronics",
       "type": "deal",
-      "offer": "24% off",
+      "offer": "26% off",
       "note": "Price drop",
       "code": null,
       "desc": "Sony's newest flagship noise cancelling headphones, with a faster processor and 12 microphones for even quieter listening. Tuned with mastering engineers and built for clear calls."
@@ -747,18 +703,6 @@
       "code": null,
       "pick": false,
       "desc": "The sturdy metal KitchenAid tilt head mixer in a smaller 4.5 quart size, with 10 speeds. Mixes up to 8 dozen cookies in one batch, and the steel bowl is dishwasher safe."
-    },
-    {
-      "asin": "B0GJTFXNRX",
-      "title": "Apple AirTag, 2nd Generation",
-      "brand": "Apple",
-      "category": "Electronics",
-      "type": "best",
-      "offer": "Best seller",
-      "note": "On Amazon's Best Sellers list today",
-      "code": null,
-      "pick": false,
-      "desc": "Clip it to your keys, wallet or bag and find it in the Find My app. The new version has a 50% louder speaker, longer range and step by step directions on iPhone and Apple Watch."
     },
     {
       "asin": "B0CYJBB2JQ",
@@ -862,7 +806,7 @@
       "brand": "Dazzle Bright",
       "category": "Christmas",
       "type": "deal",
-      "offer": "47% off",
+      "offer": "53% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -922,7 +866,7 @@
       "brand": "DG Direct",
       "category": "Christmas",
       "type": "deal",
-      "offer": "27% off",
+      "offer": "30% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -939,17 +883,6 @@
       "code": null,
       "pick": false,
       "desc": "Twelve gingerbread people and four gingerbread houses made of soft rubber, so they won't break if kids help decorate. Strings are included for hanging."
-    },
-    {
-      "asin": "B0GV1MZ2S5",
-      "title": "JBL Tune 780NC Noise Cancelling Headphones",
-      "brand": "JBL",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "47% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "Over ear wireless headphones from JBL with active noise cancelling and the 2026 update of the Tune line. Long battery life and JBL Pure Bass make them an easy everyday pair for commuting, school or travel."
     },
     {
       "asin": "B0GHY4PR3N",
@@ -1023,7 +956,7 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "46% off",
+      "offer": "50% off",
       "note": "Price drop",
       "code": null,
       "desc": "Affordable noise cancelling earbuds with a clever charging case that doubles as a phone stand. Transparency mode lets you hear what is around you."
@@ -1056,7 +989,7 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "36% off",
+      "offer": "39% off",
       "note": "Price drop",
       "code": null,
       "desc": "Budget friendly over ear headphones with hybrid active noise cancelling and a battery that lasts for days. A good first pair of noise cancelling headphones."
@@ -1078,7 +1011,7 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "31% off",
+      "offer": "35% off",
       "note": "Price drop",
       "code": null,
       "desc": "A big 80 watt outdoor speaker with punchy bass, about 24 hours of playtime and a USB port that charges your phone. Built for the backyard and the beach."
@@ -1100,7 +1033,7 @@
       "brand": "Bose",
       "category": "Electronics",
       "type": "deal",
-      "offer": "29% off",
+      "offer": "36% off",
       "note": "Price drop",
       "code": null,
       "desc": "A compact soundbar that makes voices on TV much easier to hear. It connects with one HDMI cable and also plays music over Bluetooth."
@@ -1178,7 +1111,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "42% off",
-      "note": "Limited time deal, ends soon",
+      "note": "Price drop",
       "code": null,
       "desc": "A 34 inch ultrawide WQHD monitor with HDR10 and a 100Hz refresh rate. Great for working with many windows open or for immersive games."
     },
@@ -1210,8 +1143,8 @@
       "brand": "Arlo",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "33% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "29% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Three wireless outdoor cameras with 2K video and rechargeable batteries plus a yard sign. Smart alerts let you know about people, cars and packages."
     },
@@ -1258,17 +1191,6 @@
       "note": "Price drop",
       "code": null,
       "desc": "A video baby monitor with a 6 inch screen that works right out of the box with no WiFi, app or account, so there is nothing to hack. Long battery life and long range for moving around the house."
-    },
-    {
-      "asin": "B0DG2DJCN9",
-      "title": "Foldable Drone with 1080P Camera",
-      "brand": "RELIDOL",
-      "category": "Kids",
-      "type": "deal",
-      "offer": "29% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A beginner friendly folding drone with an adjustable 1080P camera and two batteries for longer flying time. A fun gift for older kids and first time pilots."
     },
     {
       "asin": "B0D969K4X6",
@@ -1370,17 +1292,6 @@
       "desc": "A slim toaster with a touch screen for picking bread type and shade, plus four extra wide slots for bagels and thick bread."
     },
     {
-      "asin": "B0DB8JLPXK",
-      "title": "Rotating Christmas Tree Stand with Remote",
-      "brand": "DG-Direct",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "33% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A motorized stand that slowly spins your tree so every side shows off its ornaments. Fits trees up to 7.5 feet and has outlets for your lights."
-    },
-    {
       "asin": "B0C27FG8L9",
       "title": "Funistree Candle Warmer Lamp with Timer",
       "brand": "Funistree",
@@ -1480,17 +1391,6 @@
       "desc": "An interactive Buzz Lightyear from Toy Story with talking phrases, pop out wings and laser lights. A classic gift for young Toy Story fans."
     },
     {
-      "asin": "B0F5W7BQ2G",
-      "title": "Nex Playground with 12 Month Play Pass",
-      "brand": "Nex",
-      "category": "Kids",
-      "type": "best",
-      "offer": "Best seller",
-      "note": "On Amazon's Best Sellers list today",
-      "code": null,
-      "desc": "A family game console that uses a camera to track your movements, so kids play by jumping and moving instead of sitting. This bundle adds a year of extra games, including favorite characters like Elmo and Peppa Pig."
-    },
-    {
       "asin": "B0FQLK994V",
       "title": "ZipString Aracna Glow Webshooter Toy",
       "brand": "ZipString",
@@ -1519,20 +1419,9 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "66% off",
-      "note": "Limited time deal",
-      "code": null,
-      "desc": "A nine foot artificial pine garland that comes with lights already strung through it. Drape it over a mantel, stair rail or doorway for an easy holiday look."
-    },
-    {
-      "asin": "B0G2T2Q1RH",
-      "title": "LEGO Festive Gingerbread House",
-      "brand": "LEGO",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "30% off",
       "note": "Price drop",
       "code": null,
-      "desc": "A small LEGO building set that makes a cheerful gingerbread house. It is a fun holiday project for kids and families and looks nice on a shelf afterward."
+      "desc": "A nine foot artificial pine garland that comes with lights already strung through it. Drape it over a mantel, stair rail or doorway for an easy holiday look."
     },
     {
       "asin": "B0DQWQM2QF",
@@ -1552,7 +1441,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "55% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A slim, unlit artificial fir that fits tight corners and smaller rooms. Add your own lights and ornaments to make it yours."
     },
@@ -1563,7 +1452,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "44% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A seven foot artificial tree with built in LED lights that can switch between warm white and multicolor. A good pick for families who want a full tree with easy setup."
     },
@@ -1585,7 +1474,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "44% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A two foot artificial fir wreath with lights built in. Hang it on the front door or above the fireplace to welcome guests."
     },
@@ -1596,7 +1485,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "24% off",
-      "note": "Limited time deal plus a clip coupon",
+      "note": "Price drop",
       "code": null,
       "desc": "A set of six soft velvet stockings in classic red and white, about 20 inches long. Enough for the whole family to hang on the mantel."
     },
@@ -1607,20 +1496,9 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "20% off",
-      "note": "Limited time deal",
-      "code": null,
-      "desc": "A dozen 19 inch felt stockings sold together. Handy for classrooms, parties or large families who need plenty of stockings."
-    },
-    {
-      "asin": "B0CDFCK8PC",
-      "title": "Best Choice Products Nativity JOY Yard Sign",
-      "brand": "Best Choice Products",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "46% off",
       "note": "Price drop",
       "code": null,
-      "desc": "A 46 inch outdoor JOY sign with a nativity scene worked into the letters. It brings a meaningful touch to the front yard."
+      "desc": "A dozen 19 inch felt stockings sold together. Handy for classrooms, parties or large families who need plenty of stockings."
     },
     {
       "asin": "B08998T2P6",
@@ -1629,7 +1507,7 @@
       "category": "Christmas",
       "type": "deal",
       "offer": "41% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A 66 foot string of 200 LED lights that you can control from your phone. Change colors and effects for the roofline, trees or porch."
     },
@@ -1639,8 +1517,8 @@
       "brand": "Chenxiyu",
       "category": "Christmas",
       "type": "deal",
-      "offer": "26% off",
-      "note": "Limited time deal",
+      "offer": "30% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A nine foot garland decorated with pine cones and red berries plus 50 LED lights with several modes. Works well on mantels, staircases and entryways."
     },
@@ -1651,7 +1529,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "25% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A large insulated bottle with a carry handle that keeps drinks cold for hours. It fits most car cup holders, so it suits busy days on the go."
     },
@@ -1676,6 +1554,40 @@
       "note": "On Amazon's Best Sellers list today",
       "code": null,
       "desc": "A stainless steel insulated bottle with a spout you can sip from or tilt back and drink. A popular gift for students, commuters and anyone trying to drink more water."
+    },
+    {
+      "asin": "B07L4LVT68",
+      "title": "bubly Sparkling Water, Blackberry, 8 Pack",
+      "brand": "bubly",
+      "category": "Drinks",
+      "type": "fav",
+      "offer": "Simon's pick",
+      "note": "Subscribe & Save available on Amazon",
+      "code": null,
+      "pick": false,
+      "desc": "Crisp, bubbly sparkling water with a real blackberry flavor and zero calories, zero sugar and no sweeteners. Comes in 8 recyclable 12 oz cans and is one of my go to drinks."
+    },
+    {
+      "asin": "B07HDX46HS",
+      "title": "Crayola Globbles Fidget Toys, 6 Count",
+      "brand": "Crayola",
+      "category": "Kids",
+      "type": "best",
+      "offer": "Best seller",
+      "note": "On Amazon's Best Sellers list today",
+      "code": null,
+      "desc": "Squishy, sticky little balls that kids can squeeze, toss and stick to smooth surfaces. A six pack makes them an easy stocking stuffer for school age kids."
+    },
+    {
+      "asin": "B00S93EQUK",
+      "title": "Alpha Grillers Instant Read Meat Thermometer",
+      "brand": "Alpha Grillers",
+      "category": "Kitchen",
+      "type": "best",
+      "offer": "Best seller",
+      "note": "On Amazon's Best Sellers list today",
+      "code": null,
+      "desc": "A digital thermometer that gives a quick temperature reading for meat, baking and candy making. It has a backlit display and folds up for storage, which makes it a handy gift for home cooks."
     }
   ]
 }
