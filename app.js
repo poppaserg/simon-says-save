@@ -17,9 +17,15 @@
   const live = d => !d.ends || new Date(d.ends) > Date.now();
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const pct = d => { const m = String(d.offer||'').match(/(\d+)\s*%/); return m ? +m[1] : 0; };
-  const media = d => d.image ? `<div class="art photo"><img src="${esc(d.image)}" alt="" loading="lazy" width="400" height="400"></div>` : window.CAT_ART(d.category, d.title);
+  // Product photo: the deal's own image if it has one, otherwise Amazon's official Associates image link for the ASIN.
+  // If the photo fails to load (or comes back as a tiny placeholder), the card falls back to the drawn category art.
+  const amzImg = asin => `https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&ASIN=${encodeURIComponent(asin)}&Format=_SL250_&ID=AsinImage&MarketPlace=US&ServiceVersion=20070822&WS=1&tag=${TAG}&language=en_US`;
+  const media = d => `<div class="art photo"><img src="${esc(d.image || amzImg(d.asin))}" alt="" loading="lazy" width="400" height="400" data-asin="${esc(d.asin)}"></div>`;
+  const toArt = img => { const d = state.deals.find(x => x.asin === img.dataset.asin); const box = img.closest('.art'); if (d && box) box.outerHTML = window.CAT_ART(d.category, d.title); };
+  document.addEventListener('error', e => { if (e.target.tagName === 'IMG' && e.target.dataset.asin) toArt(e.target); }, true);
+  document.addEventListener('load', e => { const i = e.target; if (i.tagName === 'IMG' && i.dataset.asin && i.naturalWidth < 20) toArt(i); }, true);
   // Price shown on Amazon when the deal was added, read from the note: "$34.99 (was $169.98)".
-  const price = d => { const m = String(d.note||'').match(/\$([\d,]+\.\d\d)\s*\(was \$([\d,]+\.\d\d)\)/); return m ? {now:m[1], was:m[2]} : null; };
+  const price = d => { const m = String(d.note||'').match(/\$([\d,]+(?:\.\d\d)?)\s*\(was \$([\d,]+(?:\.\d\d)?)\)/); return m ? {now:m[1], was:m[2]} : null; };
   const when = t => { const x = new Date(t); return isNaN(x) ? '' : x.toLocaleDateString('en-US',{month:'short',day:'numeric'}) + ', ' + x.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}); };
   const shareUrl = asin => location.origin + location.pathname + '?d=' + asin;
   const SHARE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M12 3v12M7.5 7.5 12 3l4.5 4.5"/></svg>';
@@ -59,8 +65,8 @@
     const gifts = fill(byDrop.filter(d=>['Christmas','Kids','Clothing','Beauty'].includes(d.category)).slice(0,4));
     const home = fill(byDrop.filter(d=>['Smart Home','Home','Kitchen'].includes(d.category)).slice(0,4));
     const P = [
-      ['Black Friday Top Picks','Deals Simon is most excited about',picks,''],
-      ['Gift-Worthy Finds','Holiday gifts at Black Friday prices',gifts,'alt'],
+      ['Holiday Top Picks','Deals Simon is most excited about',picks,''],
+      ['Gift-Worthy Finds','Holiday gifts at sale prices',gifts,'alt'],
       ['Home and Kitchen Steals','Thermostats, vacuums, cookware and more',home,'red']
     ];
     $('panels').innerHTML = P.map(([h,s,list,cls]) => `<section class="panel ${cls}"><h2>${esc(h)} <span aria-hidden="true">›</span></h2><p class="sub">${esc(s)}</p><div class="tiles">${list.map(tile).join('')}</div></section>`).join('');
@@ -73,7 +79,7 @@
 
   function card(d){
     const p = pct(d), pr = price(d);
-    const tag = d.code ? '<span class="bftag code">Promo code</span>' : d.type==='coupon' ? '<span class="bftag coupon">Clip coupon</span>' : d.type==='best' ? '<span class="bftag best">Best seller</span>' : d.type==='fav' ? '<span class="bftag best">Simon\'s pick</span>' : '<span class="bftag">Black Friday</span>';
+    const tag = d.code ? '<span class="bftag code">Promo code</span>' : d.type==='coupon' ? '<span class="bftag coupon">Clip coupon</span>' : d.type==='best' ? '<span class="bftag best">Best seller</span>' : d.type==='fav' ? '<span class="bftag best">Simon\'s pick</span>' : '<span class="bftag">Holiday deal</span>';
     const flags = [];
     if (p >= 50) flags.push(`<li>${ICON.bolt}Huge price drop</li>`);
     if (d.pick) flags.push(`<li>${ICON.star}Top pick</li>`);
@@ -176,14 +182,15 @@
   Promise.all([
     fetch('./deals.json' + v).then(r=>r.json()),
     opt('./deals-bf.json'),
-    opt('./deals-codes.json')
-  ]).then(([data, bf, cd]) => {
-    // Promo codes come first, then the newest Black Friday batch, then the base list.
+    opt('./deals-codes.json'),
+    opt('./deals-holiday.json')
+  ]).then(([data, bf, cd, hol]) => {
+    // Promo codes come first, then the newest Holiday Deals batch, then the Black Friday batch, then the base list.
     // The first entry for an ASIN wins, and anything past its "ends" time is left out.
     const stamp = (src) => (src.deals || []).map(d=>({...d, _asof: src.updated}));
     const seen = new Set();
-    state.deals = [...stamp(cd), ...stamp(bf), ...stamp(data)].filter(d => live(d) && !seen.has(d.asin) && seen.add(d.asin));
-    state.updated = [cd.updated, bf.updated, data.updated].filter(Boolean).sort((a,b)=>new Date(b)-new Date(a))[0];
+    state.deals = [...stamp(cd), ...stamp(hol), ...stamp(bf), ...stamp(data)].filter(d => live(d) && !seen.has(d.asin) && seen.add(d.asin));
+    state.updated = [cd.updated, hol.updated, bf.updated, data.updated].filter(Boolean).sort((a,b)=>new Date(b)-new Date(a))[0];
     // A shared link (?d=ASIN) opens straight to that deal.
     const shared = new URLSearchParams(location.search).get('d');
     if (shared && /^[A-Z0-9]{10}$/i.test(shared) && state.deals.some(d=>d.asin===shared)) { state.q = shared; $('q').value = shared; setTimeout(()=>go('filters'), 300); }
