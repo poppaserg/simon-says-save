@@ -207,3 +207,6 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1re
 .sf-sub{margin:0;font-size:.9rem;color:var(--muted)}
 .storefront .btn{flex:none}
 .storefront:hover .btn.primary{background:var(--accent);color:#000}
+
+.shipnote{margin:1rem 0 0;padding:.8rem 1rem;border-radius:var(--r-md);background:rgba(61,220,132,.1);border:1px solid rgba(61,220,132,.35);font-size:.9rem;line-height:1.45;color:var(--ink)}
+.shipnote strong{color:#fff}
