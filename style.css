@@ -199,3 +199,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1re
 .actions .btn.primary{white-space:nowrap}
 .btn.ghost.share{min-height:2.75rem;width:2.75rem;padding:0;font-size:0}
 .btn.share svg{width:1.15rem;height:1.15rem;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.qchip.store{background:var(--accent);color:#000;border-color:transparent;font-weight:800}
+.storefront{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.9rem 1.25rem;margin-top:1rem;padding:1.1rem 1.2rem;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.storefront h2{font-family:var(--display);font-weight:800;font-size:1.3rem;margin:.1rem 0 .25rem;letter-spacing:-.01em}
+.sf-kicker{margin:0;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.sf-sub{margin:0;font-size:.9rem;color:var(--muted)}
+.storefront .btn{flex:none}
+.storefront:hover .btn.primary{background:var(--accent);color:#000}
