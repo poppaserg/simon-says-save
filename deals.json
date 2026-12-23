@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:50:00-05:00",
+  "updated": "2026-12-23T07:50:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -32,7 +32,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "22% off",
+      "offer": "24% off",
       "note": "Price drop",
       "code": null,
       "desc": "A slim Wi Fi thermostat from Honeywell with an easy app and voice control through Alexa or Google. Build heating and cooling schedules in a few taps and check the temperature from anywhere."
@@ -43,7 +43,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "24% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 7 day programmable touchscreen thermostat with geofencing, so it adjusts when you leave and come home. Alexa ready and ENERGY STAR certified. Needs a C wire."
@@ -121,8 +121,8 @@
       "brand": "ANRABESS",
       "category": "Clothing",
       "type": "deal",
-      "offer": "33% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "27% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A matching oversized sweatshirt and pants set for lounging, errands and travel days. Comes in lots of colors."
     },
@@ -155,7 +155,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "33% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A rugged speaker with big JBL sound, IP68 waterproof and dustproof, and up to 16 hours of play. Built to survive drops at the beach or the pool."
     },
@@ -188,7 +188,7 @@
       "category": "Kitchen",
       "type": "deal",
       "offer": "17% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "A powerful 1400 watt blender with a 72 oz pitcher and Auto iQ programs for smoothies, frozen drinks and ice cream. Crushes ice in seconds."
     },
@@ -231,7 +231,7 @@
       "brand": "CHI",
       "category": "Beauty",
       "type": "deal",
-      "offer": "63% off",
+      "offer": "52% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -254,7 +254,7 @@
       "brand": "Laura Geller",
       "category": "Beauty",
       "type": "deal",
-      "offer": "32% off",
+      "offer": "16% off",
       "note": "Price drop",
       "code": null,
       "desc": "A baked powder foundation that color corrects and gives a natural matte finish. A long time bestseller."
@@ -309,7 +309,7 @@
       "brand": "Bose",
       "category": "Electronics",
       "type": "deal",
-      "offer": "30% off",
+      "offer": "31% off",
       "note": "Price drop",
       "code": null,
       "desc": "Bose's biggest portable speaker with room filling sound, a rope handle and up to 20 hours of play."
@@ -337,17 +337,6 @@
       "desc": "Google's affordable noise cancelling earbuds with a comfy fit. Great with Android phones."
     },
     {
-      "asin": "B0G2CZDDJ5",
-      "title": "Bissell PowerClean DualBrush Stick Vacuum",
-      "brand": "Bissell",
-      "category": "Home",
-      "type": "deal",
-      "offer": "44% off",
-      "note": "Limited time deal",
-      "code": null,
-      "desc": "A cordless stick vacuum with two brush rolls that grab big and small debris on carpet and floors."
-    },
-    {
       "asin": "B0HDVZK5KP",
       "title": "Dyson Supersonic Nural Hair Dryer",
       "brand": "Dyson",
@@ -365,7 +354,7 @@
       "category": "Health",
       "type": "deal",
       "offer": "30% off",
-      "note": "Limited time deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A slim smart electric toothbrush that tracks your brushing in the app."
     },
@@ -497,7 +486,7 @@
       "brand": "Vitamix",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "13% off",
+      "offer": "12% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -522,7 +511,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "60% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "Sharp 2K video with up to 6x zoom, so you can see who's at the door from your phone. Talk to visitors live and get alerts when motion is detected. Runs on a rechargeable battery, no wiring needed."
     },
@@ -718,7 +707,7 @@
       "brand": "UMEEUTOO",
       "category": "Christmas",
       "type": "deal",
-      "offer": "23% off",
+      "offer": "18% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -790,7 +779,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Limited time deal",
+      "note": "Price drop",
       "code": null,
       "desc": "The 2026 Tune 730BT uses larger 40mm drivers and Bluetooth 6.0 for a strong, stable connection. App EQ presets and two call mics round it out. Great for music lovers on a budget."
     },
@@ -899,7 +888,7 @@
       "brand": "soundcore by Anker",
       "category": "Electronics",
       "type": "deal",
-      "offer": "35% off",
+      "offer": "23% off",
       "note": "Price drop",
       "code": null,
       "desc": "A big 80 watt outdoor speaker with punchy bass, about 24 hours of playtime and a USB port that charges your phone. Built for the backyard and the beach."
@@ -999,7 +988,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "42% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "A 34 inch ultrawide WQHD monitor with HDR10 and a 100Hz refresh rate. Great for working with many windows open or for immersive games."
     },
@@ -1240,7 +1229,7 @@
       "brand": "Yaheetech",
       "category": "Christmas",
       "type": "deal",
-      "offer": "14% off",
+      "offer": "17% off",
       "note": "Price drop",
       "code": null,
       "desc": "A six foot tree with a snowy flocked finish and 250 lights already attached. It gives a cozy winter look without any extra decorating."
