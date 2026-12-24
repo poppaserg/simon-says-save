@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:50:00-05:00",
+  "updated": "2026-12-24T07:50:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -32,7 +32,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "24% off",
+      "offer": "21% off",
       "note": "Price drop",
       "code": null,
       "desc": "A slim Wi Fi thermostat from Honeywell with an easy app and voice control through Alexa or Google. Build heating and cooling schedules in a few taps and check the temperature from anywhere."
@@ -43,7 +43,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "24% off",
+      "offer": "25% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 7 day programmable touchscreen thermostat with geofencing, so it adjusts when you leave and come home. Alexa ready and ENERGY STAR certified. Needs a C wire."
@@ -231,22 +231,11 @@
       "brand": "CHI",
       "category": "Beauty",
       "type": "deal",
-      "offer": "52% off",
+      "offer": "36% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
       "desc": "The classic ceramic flat iron that heats up fast to about 400 degrees. Straightens or curls, and makes a great gift at this price."
-    },
-    {
-      "asin": "B08TPCHYLW",
-      "title": "Lancome Lash Idole Volumizing Mascara",
-      "brand": "Lancome",
-      "category": "Beauty",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A luxury mascara with a curved silicone wand that lifts and separates lashes without clumps. A rare deep discount on Lancome."
     },
     {
       "asin": "B01H1V7WQU",
@@ -309,7 +298,7 @@
       "brand": "Bose",
       "category": "Electronics",
       "type": "deal",
-      "offer": "31% off",
+      "offer": "30% off",
       "note": "Price drop",
       "code": null,
       "desc": "Bose's biggest portable speaker with room filling sound, a rope handle and up to 20 hours of play."
@@ -342,21 +331,10 @@
       "brand": "Dyson",
       "category": "Beauty",
       "type": "deal",
-      "offer": "26% off",
-      "note": "Limited time deal",
+      "offer": "18% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Dyson's smartest hair dryer that lowers heat as it gets close to your scalp to protect your hair."
-    },
-    {
-      "asin": "B0GFPWSRP4",
-      "title": "Quip Rev Smart Oscillating Toothbrush",
-      "brand": "Quip",
-      "category": "Health",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Limited time deal, ends soon",
-      "code": null,
-      "desc": "A slim smart electric toothbrush that tracks your brushing in the app."
     },
     {
       "asin": "B0CS6WVLJ7",
@@ -420,7 +398,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "30% off",
-      "note": "Limited time deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A low cost indoor or outdoor camera with color night vision."
     },
@@ -486,7 +464,7 @@
       "brand": "Vitamix",
       "category": "Kitchen",
       "type": "deal",
-      "offer": "12% off",
+      "offer": "10% off",
       "note": "Price drop",
       "code": null,
       "pick": false,
@@ -577,7 +555,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "27% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "Sony's newest flagship noise cancelling headphones, with a faster processor and 12 microphones for even quieter listening. Tuned with mastering engineers and built for clear calls."
     },
@@ -628,18 +606,6 @@
       "code": null,
       "pick": false,
       "desc": "A fast absorbing body lotion with shea butter and vitamin E for 24 hours of moisture. Non greasy, with the cozy vanilla cashmere scent that went viral."
-    },
-    {
-      "asin": "B0G2T5PP7W",
-      "title": "LEGO Up Scaled Santa Minifigure 40820",
-      "brand": "LEGO",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "30% off",
-      "note": "Price drop",
-      "code": null,
-      "pick": false,
-      "desc": "A big buildable Santa styled like a classic LEGO minifigure, with his red suit and fluffy white beard. Fun to build together, then display all season."
     },
     {
       "asin": "B009LA2DAU",
@@ -779,7 +745,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "The 2026 Tune 730BT uses larger 40mm drivers and Bluetooth 6.0 for a strong, stable connection. App EQ presets and two call mics round it out. Great for music lovers on a budget."
     },
@@ -911,7 +877,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "36% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "A compact soundbar that makes voices on TV much easier to hear. It connects with one HDMI cable and also plays music over Bluetooth."
     },
@@ -922,7 +888,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "44% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "A rugged GPS watch with a bright AMOLED screen, up to about 18 days of battery and a built in flashlight. Great for hikers, runners and anyone hard on their gear."
     },
@@ -1010,7 +976,7 @@
       "category": "Home",
       "type": "deal",
       "offer": "31% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "A powerful robot vacuum and mop with fine filtration that is certified asthma and allergy friendly. A good fit for homes with kids or pets."
     },
@@ -1211,17 +1177,6 @@
       "note": "Limited time deal",
       "code": null,
       "desc": "A slim, unlit artificial fir that fits tight corners and smaller rooms. Add your own lights and ornaments to make it yours."
-    },
-    {
-      "asin": "B0H1D5B31M",
-      "title": "SHareconn 7 ft Prelit Christmas Tree",
-      "brand": "SHareconn",
-      "category": "Christmas",
-      "type": "deal",
-      "offer": "21% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A seven foot artificial tree with built in LED lights that can switch between warm white and multicolor. A good pick for families who want a full tree with easy setup."
     },
     {
       "asin": "B08LZ6PXPH",
