@@ -1,0 +1,27 @@
+{
+  "fps": 24,
+  "size": [768, 1366],
+  "tail": 2.0,
+  "cast": {
+    "narrator": {"filter": ""},
+    "kid":      {"filter": "rubberband=pitch=1.26"},
+    "friend":   {"filter": "rubberband=pitch=1.12:formant=preserved"}
+  },
+  "clips": [
+    {"src": "clip.mp4", "in": 0.0, "out": 3.0},
+    {"src": "clip.mp4", "in": 3.0, "out": 6.0, "synced": "stems/clip01_synced.mp4"}
+  ],
+  "lines": [
+    {"who": "narrator", "file": "voices/hello.mp3", "at": 0.3},
+    {"who": "kid", "file": "voices/kid.mp3", "at": 3.4, "trim": [0.2, 1.4]}
+  ],
+  "sfx": [
+    {"file": "sfx/twinkle.wav", "at": 0.2, "db": -16},
+    {"file": "sfx/ding.wav", "at": 3.3, "db": -18}
+  ],
+  "music": {"file": "music/bed.wav", "db": -20, "mute": [[4.0, 5.0]]},
+  "overlays": [
+    {"type": "text", "text": "1", "x": 300, "y": 900, "from": 1.0, "to": 3.0},
+    {"type": "image", "file": "art/mascot.png", "x": 520, "y": 120, "w": 220, "bob": 14, "from": 0, "to": 8}
+  ]
+}
