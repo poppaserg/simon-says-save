@@ -2,6 +2,7 @@
 """Small ffmpeg video editor for character Shorts.
 
   python3 editor.py plan.json            build <plan dir>/final.mp4
+  Clips may set "speed" (0.75 = slow motion).
   python3 editor.py plan.json --stems    also write one video+voice pair per clip
                                          (stems/clipNN.mp4 + .wav) to send to a
                                          lip-sync service; put the synced file
@@ -30,8 +31,11 @@ def load(path):
         plan.setdefault(key, [])
     return plan
 
+def clip_len(c):
+    return (c['out'] - c['in']) / c.get('speed', 1.0)
+
 def total_len(plan):
-    return sum(c['out'] - c['in'] for c in plan['clips']) + plan['tail']
+    return sum(clip_len(c) for c in plan['clips']) + plan['tail']
 
 def build_voice(plan, total):
     """Mix every character line onto one mono track, each with its cast filter."""
@@ -66,15 +70,18 @@ def build_clips(plan, stems):
         os.makedirs('stems', exist_ok=True)
     outs, t = [], 0.0
     for i, c in enumerate(plan['clips']):
-        d = c['out'] - c['in']
+        d = clip_len(c)
         out = f'seg/c{i:02d}.mp4'
         if 'synced' in c:            # lip-synced version of this clip, already cut
             src, start = c['synced'], 0
         else:
             src, start = c['src'], c['in']
         vf = (c['vf'] + ',') if c.get('vf') else ''
+        if c.get('speed', 1.0) != 1.0 and 'synced' not in c:
+            vf += f"setpts=PTS/{c['speed']},"
         vf += f'scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={fps},format=yuv420p'
-        ff('-ss', f'{start:.3f}', '-i', src, '-t', f'{d:.3f}', '-an', '-vf', vf,
+        src_len = c['out'] - c['in'] if 'synced' not in c else d
+        ff('-ss', f'{start:.3f}', '-t', f'{src_len:.3f}', '-i', src, '-t', f'{d:.3f}', '-an', '-vf', vf,
            '-c:v', 'libx264', '-crf', '14', out)
         if stems:
             ff('-i', out, '-c', 'copy', f'stems/clip{i:02d}.mp4')
@@ -101,6 +108,11 @@ def overlay_filters(plan, first_input):
                 f":fontcolor={ov.get('color', '0xFFD54A')}@{ov.get('alpha', 1)}"
                 f":borderw={ov.get('border', 10)}:bordercolor={ov.get('border_color', '0x5B2A86')}"
                 f":enable='{on}'[{nxt}]")
+        elif ov['type'] == 'video':  # a video with transparency (e.g. from talker.py), placed at x,y
+            inputs += ['-i', ov['file']]
+            steps.append(f"[{k}:v]setpts=PTS-STARTPTS+{ov.get('from', 0)}/TB,format=rgba[img{j}]")
+            steps.append(f"[{cur}][img{j}]overlay=x={ov['x']}:y={ov['y']}:enable='{on}':eof_action=pass[{nxt}]")
+            k += 1
         else:  # image: a PNG with transparency, optional gentle bobbing
             inputs += ['-loop', '1', '-i', ov['file']]
             bob = ov.get('bob', 0)
