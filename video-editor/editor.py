@@ -47,6 +47,9 @@ def build_voice(plan, total):
             a, b = ln['trim']
             chain.append(f'atrim={a}:{b}')
         chain += ['asetpts=PTS-STARTPTS', 'aresample=48000', 'aformat=channel_layouts=mono']
+        if 'trim' in ln:  # short fades so cut lines never click or chop
+            d = max(ln['trim'][1] - ln['trim'][0], 0.1)
+            chain += ['afade=t=in:d=0.03', f'afade=t=out:st={max(d - 0.06, 0):.3f}:d=0.06']
         fx = plan['cast'].get(ln.get('who', ''), {}).get('filter', '')
         if fx:
             chain.append(fx)
@@ -127,11 +130,19 @@ def mix_and_render(plan, total):
     inputs = ['-i', 'vid.mp4', '-i', 'voice.wav']
     flt, mix, k = [], '[1:a]', 2
     music = plan.get('music')
+    duck = music and music.get('duck')
+    if duck:  # music fills pauses and dips under every line (seamless bed)
+        flt.append('[1:a]asplit=2[vo][sc]')
+        mix = '[vo]'
     if music:
         inputs += ['-stream_loop', '-1', '-i', music['file']]
         mute = ''.join(f",volume=0:enable='between(t,{a},{b})'" for a, b in music.get('mute', []))
         flt.append(f"[{k}:a]aresample=48000,atrim=0:{total},volume={music.get('db', -20)}dB,"
-                   f"afade=t=in:d=1,afade=t=out:st={max(total - 2, 0)}:d=2{mute}[m]")
+                   f"afade=t=in:d=1,afade=t=out:st={max(total - 2, 0)}:d=2{mute}" + ('[m0]' if duck else '[m]'))
+        if duck:
+            flt.append('[sc]aformat=channel_layouts=stereo[sc2];[m0]aformat=channel_layouts=stereo[m1];'
+                       f"[m1][sc2]sidechaincompress=threshold={duck.get('threshold', 0.015)}:ratio={duck.get('ratio', 8)}"
+                       f":attack={duck.get('attack', 40)}:release={duck.get('release', 600)}[m]")
         mix += '[m]'
         k += 1
     for s in plan['sfx']:
