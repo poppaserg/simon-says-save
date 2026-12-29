@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:55:00-05:00",
+  "updated": "2026-12-29T07:50:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -187,7 +187,7 @@
       "brand": "CHI",
       "category": "Beauty",
       "type": "deal",
-      "offer": "13% off",
+      "offer": "43% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -199,7 +199,7 @@
       "brand": "Laura Geller",
       "category": "Beauty",
       "type": "deal",
-      "offer": "21% off",
+      "offer": "16% off",
       "note": "Price drop",
       "code": null,
       "desc": "A baked powder foundation that color corrects and gives a natural matte finish. A long time bestseller."
@@ -269,17 +269,6 @@
       "note": "Price drop",
       "code": null,
       "desc": "The redesigned Beats Pill with louder sound, water resistance and up to 24 hours of play."
-    },
-    {
-      "asin": "B0FGKTDTRB",
-      "title": "Google Pixel Buds 2a",
-      "brand": "Google",
-      "category": "Electronics",
-      "type": "deal",
-      "offer": "23% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "Google's affordable noise cancelling earbuds with a comfy fit. Great with Android phones."
     },
     {
       "asin": "B0HDVZK5KP",
@@ -397,7 +386,7 @@
       "brand": "BAYKA",
       "category": "Home",
       "type": "deal",
-      "offer": "20% off",
+      "offer": "23% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -409,22 +398,10 @@
       "brand": "BAYKA",
       "category": "Home",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "28% off",
       "note": "Price drop",
       "code": null,
       "desc": "The same popular BAYKA shelves in a warm rustic brown farmhouse finish. Easy install with a level included. Perfect over a TV, bed or toilet."
-    },
-    {
-      "asin": "B004F9L4EI",
-      "title": "Vitamix 5200 Professional Grade Blender, 64 oz",
-      "brand": "Vitamix",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "10% off",
-      "note": "Price drop",
-      "code": null,
-      "pick": false,
-      "desc": "A powerful 2 HP blender with a 64 oz container and laser cut steel blades. It handles smoothies, frozen fruit, nut butters and even hot soups. Comes with the tamper."
     },
     {
       "asin": "B0HGNPTSMT",
@@ -455,7 +432,7 @@
       "category": "Smart Home",
       "type": "deal",
       "offer": "39% off",
-      "note": "Price drop",
+      "note": "Limited time deal",
       "code": null,
       "desc": "A Wi Fi touchscreen thermostat you can control from your phone or with Alexa. Set a 7 day schedule, match the screen color to your room and save on energy bills."
     },
@@ -476,8 +453,8 @@
       "brand": "Sony",
       "category": "Electronics",
       "type": "deal",
-      "offer": "27% off",
-      "note": "Limited time deal",
+      "offer": "18% off",
+      "note": "Price drop",
       "code": null,
       "desc": "Sony's newest flagship noise cancelling headphones, with a faster processor and 12 microphones for even quieter listening. Tuned with mastering engineers and built for clear calls."
     },
@@ -689,8 +666,8 @@
       "brand": "Garmin",
       "category": "Electronics",
       "type": "deal",
-      "offer": "44% off",
-      "note": "Limited time deal, ends soon",
+      "offer": "33% off",
+      "note": "Price drop",
       "code": null,
       "desc": "A rugged GPS watch with a bright AMOLED screen, up to about 18 days of battery and a built in flashlight. Great for hikers, runners and anyone hard on their gear."
     },
@@ -744,7 +721,7 @@
       "brand": "Logitech G",
       "category": "Electronics",
       "type": "deal",
-      "offer": "31% off",
+      "offer": "23% off",
       "note": "Price drop",
       "code": null,
       "desc": "A lightweight wireless gaming headset with RGB lighting and a detachable mic. Very comfortable for long play sessions."
@@ -766,7 +743,7 @@
       "brand": "eufy",
       "category": "Home",
       "type": "deal",
-      "offer": "43% off",
+      "offer": "47% off",
       "note": "Price drop",
       "code": null,
       "desc": "A robot vacuum and roller mop with strong suction for pet hair and a station that empties the bin and washes the mop. Very hands free cleaning."
@@ -783,23 +760,12 @@
       "desc": "A powerful robot vacuum and mop with fine filtration that is certified asthma and allergy friendly. A good fit for homes with kids or pets."
     },
     {
-      "asin": "B0FJTW1G4T",
-      "title": "Arlo Essential 2K Security Camera, 3 Pack",
-      "brand": "Arlo",
-      "category": "Smart Home",
-      "type": "deal",
-      "offer": "24% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "Three wireless outdoor cameras with 2K video and rechargeable batteries plus a yard sign. Smart alerts let you know about people, cars and packages."
-    },
-    {
       "asin": "B0D3WCYXSQ",
       "title": "JLab JBuddies Studio 2 Kids Headphones",
       "brand": "JLab",
       "category": "Kids",
       "type": "deal",
-      "offer": "55% off",
+      "offer": "60% off",
       "note": "Price drop",
       "code": null,
       "desc": "Cushioned on ear headphones for kids with built in volume limits to protect little ears. They fold up and adjust as kids grow."
@@ -827,24 +793,13 @@
       "desc": "Wireless kids headphones with fun LED lights, volume limits and a very long battery that lasts for weeks of use. Great for road trips and flights."
     },
     {
-      "asin": "B0D969K4X6",
-      "title": "KOIOS Food Processor with 2 Bowls",
-      "brand": "KOIOS",
-      "category": "Kitchen",
-      "type": "deal",
-      "offer": "23% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A 500 watt food chopper with two 8 cup bowls, one glass and one stainless, so you can keep meat and veggies separate. Two speeds for chopping, mincing and pureeing."
-    },
-    {
       "asin": "B0C9CSQVBP",
       "title": "Wavytalk Ionic Hair Dryer with Diffuser",
       "brand": "Wavytalk",
       "category": "Beauty",
       "type": "deal",
-      "offer": "27% off",
-      "note": "Price drop",
+      "offer": "30% off",
+      "note": "Limited time deal",
       "code": null,
       "desc": "A powerful 1875 watt ionic dryer that cuts drying time and tames frizz. The diffuser makes it a favorite for curly and wavy hair."
     },
@@ -869,28 +824,6 @@
       "note": "Price drop",
       "code": null,
       "desc": "A magnetic power bank that snaps onto MagSafe iPhones and charges wirelessly at up to 15 watts, with a USB C port for a second device. A handy stocking stuffer."
-    },
-    {
-      "asin": "B0FKMWQFFW",
-      "title": "3 in 1 Desk Heater and Mug Warmer",
-      "brand": "Fanqiebros",
-      "category": "Home",
-      "type": "deal",
-      "offer": "28% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A small desk heater that also keeps your mug warm and works as a fan. Nice for a chilly home office or dorm."
-    },
-    {
-      "asin": "B0GXJD5JBK",
-      "title": "KANWITY Cordless Tire Inflator, 160 PSI",
-      "brand": "KANWITY",
-      "category": "Tools",
-      "type": "deal",
-      "offer": "17% off",
-      "note": "Price drop",
-      "code": null,
-      "desc": "A portable air pump with a built in battery that also runs from your car outlet. Set the pressure and it stops on its own. Good to keep in the trunk."
     },
     {
       "asin": "B0H56LHS3S",
@@ -935,18 +868,6 @@
       "note": "On Amazon's Best Sellers list today",
       "code": null,
       "desc": "A wrist worn string launcher that shoots glow in the dark string and reels it back in. It comes with a travel box and colorful strings, a fun stocking stuffer for superhero fans."
-    },
-    {
-      "asin": "B07L4LVT68",
-      "title": "bubly Sparkling Water, Blackberry, 8 Pack",
-      "brand": "bubly",
-      "category": "Drinks",
-      "type": "fav",
-      "offer": "Simon's pick",
-      "note": "In stock on Amazon",
-      "code": null,
-      "pick": false,
-      "desc": "Crisp, bubbly sparkling water with a real blackberry flavor and zero calories, zero sugar and no sweeteners. Comes in 8 recyclable 12 oz cans and is one of my go to drinks."
     },
     {
       "asin": "B00S93EQUK",
