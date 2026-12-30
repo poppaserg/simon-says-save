@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:50:00-05:00",
+  "updated": "2026-12-30T07:50:00-05:00",
   "tag": "sergiosimon-20",
   "deals": [
     {
@@ -43,7 +43,7 @@
       "brand": "Honeywell",
       "category": "Smart Home",
       "type": "deal",
-      "offer": "25% off",
+      "offer": "28% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 7 day programmable touchscreen thermostat with geofencing, so it adjusts when you leave and come home. Alexa ready and ENERGY STAR certified. Needs a C wire."
@@ -187,7 +187,7 @@
       "brand": "CHI",
       "category": "Beauty",
       "type": "deal",
-      "offer": "43% off",
+      "offer": "35% off",
       "note": "Price drop",
       "code": null,
       "pick": true,
@@ -398,7 +398,7 @@
       "brand": "BAYKA",
       "category": "Home",
       "type": "deal",
-      "offer": "28% off",
+      "offer": "25% off",
       "note": "Price drop",
       "code": null,
       "desc": "The same popular BAYKA shelves in a warm rustic brown farmhouse finish. Easy install with a level included. Perfect over a TV, bed or toilet."
@@ -524,7 +524,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "50% off",
-      "note": "Limited time deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "The 2026 Tune 730BT uses larger 40mm drivers and Bluetooth 6.0 for a strong, stable connection. App EQ presets and two call mics round it out. Great for music lovers on a budget."
     },
@@ -656,7 +656,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "36% off",
-      "note": "Price drop",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A compact soundbar that makes voices on TV much easier to hear. It connects with one HDMI cable and also plays music over Bluetooth."
     },
@@ -732,7 +732,7 @@
       "brand": "Samsung",
       "category": "Electronics",
       "type": "deal",
-      "offer": "28% off",
+      "offer": "30% off",
       "note": "Price drop",
       "code": null,
       "desc": "A 34 inch ultrawide WQHD monitor with HDR10 and a 100Hz refresh rate. Great for working with many windows open or for immersive games."
@@ -743,7 +743,7 @@
       "brand": "eufy",
       "category": "Home",
       "type": "deal",
-      "offer": "47% off",
+      "offer": "43% off",
       "note": "Price drop",
       "code": null,
       "desc": "A robot vacuum and roller mop with strong suction for pet hair and a station that empties the bin and washes the mop. Very hands free cleaning."
@@ -765,7 +765,7 @@
       "brand": "JLab",
       "category": "Kids",
       "type": "deal",
-      "offer": "60% off",
+      "offer": "55% off",
       "note": "Price drop",
       "code": null,
       "desc": "Cushioned on ear headphones for kids with built in volume limits to protect little ears. They fold up and adjust as kids grow."
@@ -854,7 +854,7 @@
       "category": "Electronics",
       "type": "deal",
       "offer": "29% off",
-      "note": "Limited time deal",
+      "note": "Limited time deal, ends soon",
       "code": null,
       "desc": "A magnetic power bank that charges newer iPhones wirelessly at up to 25 watts and can fast charge other devices over USB C."
     },
@@ -904,28 +904,6 @@
       "desc": "A large insulated tumbler with a handle, a straw lid and a base that fits most car cup holders. It keeps drinks cold for hours and makes an easy last minute gift."
     },
     {
-      "asin": "B002G9UDYG",
-      "title": "Carhartt Watch Cap Beanie",
-      "brand": "Carhartt",
-      "category": "Clothing",
-      "type": "best",
-      "offer": "Best seller",
-      "note": "On Amazon's Best Sellers list today",
-      "code": null,
-      "desc": "A classic rib knit beanie that stretches to fit and keeps ears warm on cold days. It comes in lots of colors and works as a simple stocking stuffer for teens and adults."
-    },
-    {
-      "asin": "B0FH6YL3XC",
-      "title": "Astercook Bamboo Cutting Boards",
-      "brand": "Astercook",
-      "category": "Kitchen",
-      "type": "best",
-      "offer": "Best seller",
-      "note": "On Amazon's Best Sellers list today",
-      "code": null,
-      "desc": "A set of sturdy bamboo cutting boards in different sizes for chopping, slicing and serving. They are a practical pick for everyday cooks and make a simple housewarming gift."
-    },
-    {
       "asin": "B0DWGVM7RY",
       "title": "Flip 7 Card Game",
       "brand": "USAOPOLY",
@@ -946,6 +924,40 @@
       "note": "On Amazon's Best Sellers list today",
       "code": null,
       "desc": "A pocket sized brain teaser with colorful pieces and a booklet of over 200 puzzle challenges that get harder as you go. It builds problem solving skills and is great for road trips and quiet time."
+    },
+    {
+      "asin": "B07L4LVT68",
+      "title": "bubly Sparkling Water, Blackberry, 8 Pack",
+      "brand": "bubly",
+      "category": "Drinks",
+      "type": "fav",
+      "offer": "Simon's pick",
+      "note": "In stock on Amazon",
+      "code": null,
+      "pick": false,
+      "desc": "Crisp, bubbly sparkling water with a real blackberry flavor and zero calories, zero sugar and no sweeteners. Comes in 8 recyclable 12 oz cans and is one of my go to drinks."
+    },
+    {
+      "asin": "B07B6ZN7P8",
+      "title": "LeapFrog Learning Friends 100 Words Book",
+      "brand": "LeapFrog",
+      "category": "Kids",
+      "type": "best",
+      "offer": "Best seller",
+      "note": "On Amazon's Best Sellers list today",
+      "code": null,
+      "desc": "An interactive picture book that says words out loud when little ones press the pages. It teaches 100 everyday words in English and Spanish for toddlers."
+    },
+    {
+      "asin": "B077Z1R28P",
+      "title": "Taco Cat Goat Cheese Pizza Card Game",
+      "brand": "Taco Cat Goat Cheese Pizza",
+      "category": "Kids",
+      "type": "best",
+      "offer": "Best seller",
+      "note": "On Amazon's Best Sellers list today",
+      "code": null,
+      "desc": "A fast and silly slap card game where players race to match cards with the words they call out. It plays with two to eight people ages seven and up, so it is a great pick for family game night."
     }
   ]
 }
